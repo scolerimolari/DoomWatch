@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T07:18:52+00:00",
-  "generatedAt": "2026-11-29T07:18:52+00:00",
+  "updatedAt": "2026-11-29T20:27:16+00:00",
+  "generatedAt": "2026-11-29T20:27:16+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:47+00:00"
+      "checkedAt": "2026-11-29T20:27:10+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:47+00:00"
+      "checkedAt": "2026-11-29T20:27:10+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:47+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:47+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:48+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:48+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:48+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:48+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:48+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:48+00:00"
+      "checkedAt": "2026-11-29T20:27:11+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-11-29T07:18:49+00:00",
+      "checkedAt": "2026-11-29T20:27:13+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:50+00:00",
+      "checkedAt": "2026-11-29T20:27:14+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b044e1987fd9efe822cc25f/CSV__2018_-__.csv",
       "observationsImported": 465,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:51+00:00",
+      "checkedAt": "2026-11-29T20:27:15+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:51+00:00",
+      "checkedAt": "2026-11-29T20:27:15+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:51+00:00",
+      "checkedAt": "2026-11-29T20:27:15+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,7 +88,7 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-11-29T07:18:49+00:00",
+      "checkedAt": "2026-11-29T20:27:13+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.3099,
       "eligibleSeries": 14,
@@ -45752,10 +45752,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 59440.03,
-      "changePct": 2.826,
+      "price": 60254.56,
+      "changePct": 4.235,
       "currency": "USD",
-      "observedAt": "2026-11-29T07:18:42+00:00",
+      "observedAt": "2026-11-29T20:27:05+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53111,7 +53111,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 59440.03125
+          "value": 60254.558594
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -60473,13 +60473,13 @@
         },
         {
           "date": "2026-11-29",
-          "value": 45378.295727
+          "value": 46000.130237
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.266,
-      "gbpPrice": 45377.532636
+      "gbpChangePct": 1.64,
+      "gbpPrice": 45999.35873
     }
   },
   "fx": {
@@ -184955,7 +184955,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-11-29T07:18:50+00:00",
+    "updatedAt": "2026-11-29T20:27:14+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b044e1987fd9efe822cc25f/CSV__2018_-__.csv",
@@ -197114,7 +197114,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-11-29T07:18:51+00:00",
+    "supermarketIndexUpdatedAt": "2026-11-29T20:27:15+00:00",
     "supermarketIndex": {
       "vintage": "2026-W47",
       "publishedAt": "2026-11-23T11:12:48Z",
@@ -197136,16 +197136,64 @@
   },
   "news": [
     {
-      "title": "How to cut the cost of Christmas, from dinners to days out",
-      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "source": "DEFRA",
+      "publishedAt": "2026-11-29T17:38:42Z"
+    },
+    {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T17:36:28+00:00"
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T14:47:03+00:00"
+    },
+    {
+      "title": "Why solo dining is a rising self-care trend",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "publishedAt": "2026-11-29T07:08:06+00:00"
+      "publishedAt": "2026-11-29T14:37:52+00:00"
+    },
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T14:09:46+00:00"
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T10:50:34+00:00"
     },
     {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "publishedAt": "2026-11-29T06:55:43+00:00"
+      "publishedAt": "2026-11-29T08:54:20+00:00"
+    },
+    {
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T08:41:47+00:00"
+    },
+    {
+      "title": "Independent shops pin hopes on Christmas events",
+      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-11-29T07:36:49+00:00"
+    },
+    {
+      "title": "How to cut the cost of Christmas, from dinners to days out",
+      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-11-29T07:08:06+00:00"
     },
     {
       "title": "What do people think of Translink's off-peak discount ending?",
@@ -197154,10 +197202,10 @@
       "publishedAt": "2026-11-29T06:50:21+00:00"
     },
     {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-11-29T04:12:53+00:00"
+      "publishedAt": "2026-11-29T05:44:25+00:00"
     },
     {
       "title": "Google halts 'illegal construction' of Belgian AI data centre",
@@ -197172,10 +197220,28 @@
       "publishedAt": "2026-11-29T02:17:31+00:00"
     },
     {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T02:00:28+00:00"
+    },
+    {
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T00:58:01+00:00"
+    },
+    {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
       "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-11-29T00:15:37+00:00"
+    },
+    {
+      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-11-29T00:01:11+00:00"
     },
     {
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
@@ -197248,75 +197314,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-11-28T10:34:58+00:00"
-    },
-    {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-11-28T07:31:14+00:00"
-    },
-    {
-      "title": "Butcher blames costs for closure after 127 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-11-28T07:18:47+00:00"
-    },
-    {
-      "title": "Nigeria's acting legend who was loved across Africa and beyond",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-11-28T01:20:35+00:00"
-    },
-    {
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-11-28T00:50:11+00:00"
-    },
-    {
-      "title": "Policy paper: Water Environment Improvement Fund projects for 2026 to 2027",
-      "url": "https://www.gov.uk/government/publications/water-environment-improvement-fund-projects-for-2026-to-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-11-28T00:01:00Z"
-    },
-    {
-      "title": "Millions in water company fines to go to water clean-up projects across the country",
-      "url": "https://www.gov.uk/government/news/millions-in-water-company-fines-to-go-to-water-clean-up-projects-across-the-country",
-      "source": "DEFRA",
-      "publishedAt": "2026-11-28T00:01:00Z"
-    },
-    {
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-11-27T23:02:35+00:00"
-    },
-    {
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-11-27T18:42:50+00:00"
-    },
-    {
-      "title": "England 2014 to 2020 European Structural and Investment Funds",
-      "url": "https://www.gov.uk/guidance/england-2014-to-2020-european-structural-and-investment-funds",
-      "source": "DEFRA",
-      "publishedAt": "2026-11-27T17:06:57Z"
-    },
-    {
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-11-27T16:46:47+00:00"
-    },
-    {
-      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
-      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
-      "source": "DEFRA",
-      "publishedAt": "2026-11-27T16:43:08Z"
     }
   ],
   "supplyNews": [
+    {
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "source": "DEFRA",
+      "publishedAt": "2026-11-29T17:38:42Z"
+    },
     {
       "title": "Policy paper: Water Environment Improvement Fund projects for 2026 to 2027",
       "url": "https://www.gov.uk/government/publications/water-environment-improvement-fund-projects-for-2026-to-2027",
@@ -197430,12 +197436,6 @@
       "url": "https://www.gov.uk/guidance/air-pollution-monitoring-polycyclic-aromatic-hydrocarbon-network",
       "source": "DEFRA",
       "publishedAt": "2026-11-27T09:49:44Z"
-    },
-    {
-      "title": "Accredited official statistics: Farm Accounts in England 2025/26",
-      "url": "https://www.gov.uk/government/statistics/announcements/farm-accounts-in-england-202526",
-      "source": "DEFRA",
-      "publishedAt": "2026-11-27T09:10:53Z"
     }
   ],
   "foodInflationHistory": [
