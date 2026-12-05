@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:37:33+00:00",
-  "generatedAt": "2026-12-05T07:37:33+00:00",
+  "updatedAt": "2026-12-05T20:23:56+00:00",
+  "generatedAt": "2026-12-05T20:23:56+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:28+00:00"
+      "checkedAt": "2026-12-05T20:23:51+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:51+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:51+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:51+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:52+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:52+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:52+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:52+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:52+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:29+00:00"
+      "checkedAt": "2026-12-05T20:23:52+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-05T07:37:31+00:00",
+      "checkedAt": "2026-12-05T20:23:54+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:31+00:00",
+      "checkedAt": "2026-12-05T20:23:54+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b0d8b80c29db7468056c277/CSV__2018_-__.csv",
       "observationsImported": 466,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:32+00:00",
+      "checkedAt": "2026-12-05T20:23:55+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:32+00:00",
+      "checkedAt": "2026-12-05T20:23:55+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:33+00:00",
+      "checkedAt": "2026-12-05T20:23:55+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,7 +88,7 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-05T07:37:31+00:00",
+      "checkedAt": "2026-12-05T20:23:53+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2988,
       "eligibleSeries": 14,
@@ -45932,10 +45932,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 44931.36,
-      "changePct": -8.988,
+      "price": 43298.52,
+      "changePct": -12.296,
       "currency": "USD",
-      "observedAt": "2026-12-05T07:37:22+00:00",
+      "observedAt": "2026-12-05T20:23:46+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53315,7 +53315,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 44931.359375
+          "value": 43298.519531
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -60701,13 +60701,13 @@
         },
         {
           "date": "2026-12-05",
-          "value": 34653.750154
+          "value": 33394.406462
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -0.941,
-      "gbpPrice": 34594.518017
+      "gbpChangePct": -4.541,
+      "gbpPrice": 33337.326763
     }
   },
   "fx": {
@@ -60716,7 +60716,7 @@
       "price": 1.2988,
       "changePct": -2.346,
       "currency": "USD",
-      "observedAt": "2026-12-04T22:29:31+00:00",
+      "observedAt": "2026-12-04T22:29:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -65997,7 +65997,7 @@
       "price": 1.199,
       "changePct": 1.938,
       "currency": "EUR",
-      "observedAt": "2026-12-04T22:29:31+00:00",
+      "observedAt": "2026-12-04T22:28:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -71262,7 +71262,7 @@
       "price": 1.083,
       "changePct": -4.21,
       "currency": "USD",
-      "observedAt": "2026-12-04T22:29:31+00:00",
+      "observedAt": "2026-12-04T22:29:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -185653,7 +185653,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-05T07:37:31+00:00",
+    "updatedAt": "2026-12-05T20:23:54+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b0d8b80c29db7468056c277/CSV__2018_-__.csv",
@@ -199432,7 +199432,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-05T07:37:33+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-05T20:23:55+00:00",
     "supermarketIndex": {
       "vintage": "2026-W48",
       "publishedAt": "2026-12-04T15:30:19Z",
@@ -199454,16 +199454,70 @@
   },
   "news": [
     {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T20:16:36+00:00"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T20:08:19+00:00"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T18:55:01+00:00"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T18:08:07+00:00"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T16:59:38+00:00"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T15:55:50+00:00"
+    },
+    {
+      "title": "Community cafe tackles food poverty and isolation",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-05T12:20:06+00:00"
+    },
+    {
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T10:04:08+00:00"
+    },
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-05T08:54:40+00:00"
+    },
+    {
       "title": "Thousands of toys on offer from £1 at charity sale",
       "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-05T07:16:33+00:00"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-05T06:57:02+00:00"
     },
     {
       "title": "Meet the face behind a viral AI chatbot",
@@ -199478,16 +199532,10 @@
       "publishedAt": "2026-12-05T06:05:38+00:00"
     },
     {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-05T05:25:10+00:00"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-05T03:57:42+00:00"
+      "publishedAt": "2026-12-05T06:02:51+00:00"
     },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -199512,12 +199560,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-05T02:08:26+00:00"
-    },
-    {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-05T02:00:24+00:00"
     },
     {
       "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
@@ -199550,22 +199592,10 @@
       "publishedAt": "2026-12-04T23:00:13+00:00"
     },
     {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-04T21:55:57+00:00"
-    },
-    {
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-04T21:14:42+00:00"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-04T20:54:46+00:00"
     },
     {
       "title": "Chancellor confirms £1.2bn miners' pension cash move",
@@ -199592,46 +199622,16 @@
       "publishedAt": "2026-12-04T19:02:19+00:00"
     },
     {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-04T18:34:47+00:00"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-04T18:19:52+00:00"
-    },
-    {
       "title": "Race to find new home for town centre post office",
       "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-04T18:04:45+00:00"
     },
     {
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-04T17:17:58+00:00"
-    },
-    {
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-04T16:52:39+00:00"
-    },
-    {
       "title": "Timber Procurement Policy (TPP): prove legality and sustainability",
       "url": "https://www.gov.uk/guidance/timber-procurement-policy-tpp-prove-legality-and-sustainablity",
       "source": "DEFRA",
       "publishedAt": "2026-12-04T16:34:00Z"
-    },
-    {
-      "title": "Guidance: Timber certification schemes (Category A evidence): evaluation criteria",
-      "url": "https://www.gov.uk/government/publications/timber-certification-schemes-category-a-evidence-evaluation-criteria",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-04T16:33:48Z"
     }
   ],
   "supplyNews": [
