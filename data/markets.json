@@ -1,66 +1,66 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:55:21+00:00",
-  "generatedAt": "2026-12-08T01:55:21+00:00",
+  "updatedAt": "2026-12-08T18:12:39+00:00",
+  "generatedAt": "2026-12-08T18:12:39+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:12+00:00"
+      "checkedAt": "2026-12-08T18:12:29+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:12+00:00"
+      "checkedAt": "2026-12-08T18:12:29+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:12+00:00"
+      "checkedAt": "2026-12-08T18:12:29+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:12+00:00"
+      "checkedAt": "2026-12-08T18:12:29+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:13+00:00"
+      "checkedAt": "2026-12-08T18:12:29+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:13+00:00"
+      "checkedAt": "2026-12-08T18:12:30+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:13+00:00"
+      "checkedAt": "2026-12-08T18:12:30+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:13+00:00"
+      "checkedAt": "2026-12-08T18:12:30+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:14+00:00"
+      "checkedAt": "2026-12-08T18:12:30+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:14+00:00"
+      "checkedAt": "2026-12-08T18:12:31+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-08T01:55:16+00:00",
+      "checkedAt": "2026-12-08T18:12:36+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:18+00:00",
+      "checkedAt": "2026-12-08T18:12:38+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
-      "csvUrl": "https://assets.publishing.service.gov.uk/media/6b0d8b80c29db7468056c277/CSV__2018_-__.csv",
-      "observationsImported": 466,
-      "latestObservation": "2026-11-30",
+      "csvUrl": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv",
+      "observationsImported": 467,
+      "latestObservation": "2026-12-07",
       "note": "Official UK weekly average pump prices. Not Northern Ireland-only or local forecourt prices."
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:20+00:00",
+      "checkedAt": "2026-12-08T18:12:38+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:20+00:00",
+      "checkedAt": "2026-12-08T18:12:38+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:20+00:00",
+      "checkedAt": "2026-12-08T18:12:39+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,22 +88,22 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-08T01:55:16+00:00",
+      "checkedAt": "2026-12-08T18:12:36+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
-      "latestRate": 1.2991,
+      "latestRate": 1.3009,
       "eligibleSeries": 14,
       "convertedSeries": 14,
-      "convertedObservations": 18336,
+      "convertedObservations": 18356,
       "note": "USD-denominated commodities, Bitcoin and US shares receive GBP display values. Historical conversion uses the most recent GBP/USD daily close on or before each observation date; native USD source values are preserved. Index points and FX quotes remain in their natural units."
     }
   },
   "commodities": {
     "gold": {
       "symbol": "GC=F",
-      "price": 3803.5,
-      "changePct": 113.117,
+      "price": 3794.4,
+      "changePct": 112.512,
       "currency": "USD",
-      "observedAt": "2026-12-08T01:45:11+00:00",
+      "observedAt": "2026-12-08T18:02:24+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -5191,11 +5191,11 @@
         },
         {
           "date": "2026-12-07",
-          "value": 3795.399902
+          "value": 3784.800049
         },
         {
           "date": "2026-12-08",
-          "value": 3803.5
+          "value": 3794.399902
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -10289,24 +10289,24 @@
         },
         {
           "date": "2026-12-07",
-          "value": 2922.87496
+          "value": 2914.711909
         },
         {
           "date": "2026-12-08",
-          "value": 2927.706021
+          "value": 2916.830585
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 0.165,
-      "gbpPrice": 2927.796167
+      "gbpChangePct": 0.073,
+      "gbpPrice": 2916.749942
     },
     "silver": {
       "symbol": "SI=F",
-      "price": 45.645,
-      "changePct": 102.984,
+      "price": 45.225,
+      "changePct": 101.987,
       "currency": "USD",
-      "observedAt": "2026-12-08T01:45:09+00:00",
+      "observedAt": "2026-12-08T18:02:26+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -15390,11 +15390,11 @@
         },
         {
           "date": "2026-12-07",
-          "value": 46.005001
+          "value": 44.633999
         },
         {
           "date": "2026-12-08",
-          "value": 45.645
+          "value": 45.224998
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -20484,24 +20484,24 @@
         },
         {
           "date": "2026-12-07",
-          "value": 35.428906
+          "value": 34.373084
         },
         {
           "date": "2026-12-08",
-          "value": 35.134781
+          "value": 34.765354
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": -0.83,
-      "gbpPrice": 35.135863
+      "gbpChangePct": 1.141,
+      "gbpPrice": 34.764394
     },
     "brent": {
       "symbol": "BZ=F",
-      "price": 89.43,
-      "changePct": 18.545,
+      "price": 90.0,
+      "changePct": 18.702,
       "currency": "USD",
-      "observedAt": "2026-12-08T01:44:29+00:00",
+      "observedAt": "2026-12-08T18:02:26+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -25589,11 +25589,11 @@
         },
         {
           "date": "2026-12-07",
-          "value": 92.760002
+          "value": 89.889999
         },
         {
           "date": "2026-12-08",
-          "value": 89.43
+          "value": 90.0
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -30687,26 +30687,26 @@
         },
         {
           "date": "2026-12-07",
-          "value": 71.435394
+          "value": 69.225176
         },
         {
           "date": "2026-12-08",
-          "value": 68.837847
+          "value": 69.184788
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per barrel",
-      "gbpChangePct": -3.636,
-      "gbpPrice": 68.839966
+      "gbpChangePct": -0.058,
+      "gbpPrice": 69.182873
     }
   },
   "indices": {
     "sp500": {
       "symbol": "^GSPC",
-      "price": 7222.54,
-      "changePct": 54.106,
+      "price": 7251.06,
+      "changePct": 54.238,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:37:39+00:00",
+      "observedAt": "2026-12-08T18:12:28+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -35779,6 +35779,10 @@
         {
           "date": "2026-12-07",
           "value": 7222.540039
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7251.060059
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -35788,10 +35792,10 @@
     },
     "nasdaq": {
       "symbol": "^IXIC",
-      "price": 23826.035,
-      "changePct": 51.885,
+      "price": 24022.145,
+      "changePct": 52.164,
       "currency": "USD",
-      "observedAt": "2026-12-07T22:15:59+00:00",
+      "observedAt": "2026-12-08T18:12:27+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -40863,7 +40867,11 @@
         },
         {
           "date": "2026-12-07",
-          "value": 23826.035156
+          "value": 23826.039062
+        },
+        {
+          "date": "2026-12-08",
+          "value": 24022.144531
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -40873,10 +40881,10 @@
     },
     "ftse100": {
       "symbol": "^FTSE",
-      "price": 10976.93,
-      "changePct": 49.551,
+      "price": 10951.74,
+      "changePct": 49.259,
       "currency": "GBP",
-      "observedAt": "2026-12-07T16:35:30+00:00",
+      "observedAt": "2026-12-08T16:35:30+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -45977,6 +45985,14 @@
         {
           "date": "2026-12-04",
           "value": 10976.299805
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10976.900391
+        },
+        {
+          "date": "2026-12-08",
+          "value": 10951.740234
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -45988,10 +46004,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 46879.83,
-      "changePct": -7.177,
+      "price": 47690.36,
+      "changePct": -5.573,
       "currency": "USD",
-      "observedAt": "2026-12-08T01:55:10+00:00",
+      "observedAt": "2026-12-08T18:12:27+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53379,11 +53395,11 @@
         },
         {
           "date": "2026-12-07",
-          "value": 47854.71875
+          "value": 47403.433594
         },
         {
           "date": "2026-12-08",
-          "value": 46879.828125
+          "value": 47690.359375
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -60777,26 +60793,26 @@
         },
         {
           "date": "2026-12-07",
-          "value": 36853.391679
+          "value": 36505.852522
         },
         {
           "date": "2026-12-08",
-          "value": 36085.278049
+          "value": 36660.526677
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -2.084,
-      "gbpPrice": 36086.390578
+      "gbpChangePct": 0.424,
+      "gbpPrice": 36659.512645
     }
   },
   "fx": {
     "GBPUSD": {
       "symbol": "GBPUSD=X",
-      "price": 1.2991,
-      "changePct": -1.925,
+      "price": 1.3009,
+      "changePct": -1.789,
       "currency": "USD",
-      "observedAt": "2026-12-08T01:55:09+00:00",
+      "observedAt": "2026-12-08T18:12:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -66076,7 +66092,7 @@
         },
         {
           "date": "2026-12-08",
-          "value": 1.29914
+          "value": 1.300864
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -66086,10 +66102,10 @@
     },
     "GBPEUR": {
       "symbol": "GBPEUR=X",
-      "price": 1.1946,
-      "changePct": 1.677,
+      "price": 1.1966,
+      "changePct": 1.847,
       "currency": "EUR",
-      "observedAt": "2026-12-08T01:54:09+00:00",
+      "observedAt": "2026-12-08T18:12:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -71353,7 +71369,7 @@
         },
         {
           "date": "2026-12-08",
-          "value": 1.1946
+          "value": 1.1966
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -71363,10 +71379,10 @@
     },
     "EURUSD": {
       "symbol": "EURUSD=X",
-      "price": 1.0874,
-      "changePct": -3.574,
+      "price": 1.087,
+      "changePct": -3.609,
       "currency": "USD",
-      "observedAt": "2026-12-08T01:55:09+00:00",
+      "observedAt": "2026-12-08T18:12:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -76630,7 +76646,7 @@
         },
         {
           "date": "2026-12-08",
-          "value": 1.087429
+          "value": 1.086957
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -76642,10 +76658,10 @@
   "stocks": [
     {
       "symbol": "AAPL",
-      "price": 349.46,
-      "changePct": 104.148,
+      "price": 352.11,
+      "changePct": 101.114,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:01+00:00",
+      "observedAt": "2026-12-08T18:12:30+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -81714,6 +81730,14 @@
         {
           "date": "2026-12-04",
           "value": 345.869995
+        },
+        {
+          "date": "2026-12-07",
+          "value": 349.459991
+        },
+        {
+          "date": "2026-12-08",
+          "value": 352.110107
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -86788,19 +86812,27 @@
         {
           "date": "2026-12-04",
           "value": 266.755615
+        },
+        {
+          "date": "2026-12-07",
+          "value": 269.122591
+        },
+        {
+          "date": "2026-12-08",
+          "value": 270.674034
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.113,
-      "gbpPrice": 269.001617
+      "gbpChangePct": 0.576,
+      "gbpPrice": 270.666462
     },
     {
       "symbol": "MSFT",
-      "price": 458.57,
-      "changePct": 36.919,
+      "price": 472.64,
+      "changePct": 41.099,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:01+00:00",
+      "observedAt": "2026-12-08T18:12:29+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -91869,6 +91901,14 @@
         {
           "date": "2026-12-04",
           "value": 450.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 458.570007
+        },
+        {
+          "date": "2026-12-08",
+          "value": 472.640015
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -96943,19 +96983,27 @@
         {
           "date": "2026-12-04",
           "value": 347.066899
+        },
+        {
+          "date": "2026-12-07",
+          "value": 353.149293
+        },
+        {
+          "date": "2026-12-08",
+          "value": 363.327769
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -3.281,
-      "gbpPrice": 352.990532
+      "gbpChangePct": 2.882,
+      "gbpPrice": 363.317703
     },
     {
       "symbol": "NVDA",
-      "price": 130.87,
-      "changePct": 303.583,
+      "price": 131.365,
+      "changePct": 312.76,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:00+00:00",
+      "observedAt": "2026-12-08T18:12:30+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -102024,6 +102072,14 @@
         {
           "date": "2026-12-04",
           "value": 138.809998
+        },
+        {
+          "date": "2026-12-07",
+          "value": 130.869995
+        },
+        {
+          "date": "2026-12-08",
+          "value": 131.365005
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -107098,19 +107154,27 @@
         {
           "date": "2026-12-04",
           "value": 107.058568
+        },
+        {
+          "date": "2026-12-07",
+          "value": 100.784276
+        },
+        {
+          "date": "2026-12-08",
+          "value": 100.982889
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -7.444,
-      "gbpPrice": 100.738973
+      "gbpChangePct": 0.197,
+      "gbpPrice": 100.980091
     },
     {
       "symbol": "AMZN",
-      "price": 255.26,
-      "changePct": 44.898,
+      "price": 260.56,
+      "changePct": 47.913,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:01+00:00",
+      "observedAt": "2026-12-08T18:12:29+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -112179,6 +112243,14 @@
         {
           "date": "2026-12-04",
           "value": 254.520004
+        },
+        {
+          "date": "2026-12-07",
+          "value": 255.259995
+        },
+        {
+          "date": "2026-12-08",
+          "value": 260.559998
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -117253,19 +117325,27 @@
         {
           "date": "2026-12-04",
           "value": 196.301041
+        },
+        {
+          "date": "2026-12-07",
+          "value": 196.578244
+        },
+        {
+          "date": "2026-12-08",
+          "value": 200.297647
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.256,
-      "gbpPrice": 196.489878
+      "gbpChangePct": 1.892,
+      "gbpPrice": 200.292105
     },
     {
       "symbol": "GOOGL",
-      "price": 287.75,
-      "changePct": 95.389,
+      "price": 287.195,
+      "changePct": 93.807,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:01+00:00",
+      "observedAt": "2026-12-08T18:12:30+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -122334,6 +122414,14 @@
         {
           "date": "2026-12-04",
           "value": 285.390015
+        },
+        {
+          "date": "2026-12-07",
+          "value": 287.75
+        },
+        {
+          "date": "2026-12-08",
+          "value": 287.195007
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -127408,19 +127496,27 @@
         {
           "date": "2026-12-04",
           "value": 220.109839
+        },
+        {
+          "date": "2026-12-07",
+          "value": 221.599118
+        },
+        {
+          "date": "2026-12-08",
+          "value": 220.772507
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.778,
-      "gbpPrice": 221.4995
+      "gbpChangePct": -0.373,
+      "gbpPrice": 220.766392
     },
     {
       "symbol": "META",
-      "price": 650.6,
-      "changePct": 101.543,
+      "price": 665.975,
+      "changePct": 101.469,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:00+00:00",
+      "observedAt": "2026-12-08T18:12:31+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -132489,6 +132585,14 @@
         {
           "date": "2026-12-04",
           "value": 625.700012
+        },
+        {
+          "date": "2026-12-07",
+          "value": 650.599976
+        },
+        {
+          "date": "2026-12-08",
+          "value": 665.974976
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -137563,19 +137667,27 @@
         {
           "date": "2026-12-04",
           "value": 482.577251
+        },
+        {
+          "date": "2026-12-07",
+          "value": 501.033469
+        },
+        {
+          "date": "2026-12-08",
+          "value": 511.948194
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.107,
-      "gbpPrice": 500.808252
+      "gbpChangePct": 2.178,
+      "gbpPrice": 511.934046
     },
     {
       "symbol": "BRK-B",
-      "price": 576.28,
-      "changePct": 102.225,
+      "price": 574.41,
+      "changePct": 102.457,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:01:46+00:00",
+      "observedAt": "2026-12-08T18:12:31+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -142644,6 +142756,14 @@
         {
           "date": "2026-12-04",
           "value": 581.950012
+        },
+        {
+          "date": "2026-12-07",
+          "value": 576.280029
+        },
+        {
+          "date": "2026-12-08",
+          "value": 574.409973
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -147718,19 +147838,27 @@
         {
           "date": "2026-12-04",
           "value": 448.834636
+        },
+        {
+          "date": "2026-12-07",
+          "value": 443.798944
+        },
+        {
+          "date": "2026-12-08",
+          "value": 441.560358
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 1.706,
-      "gbpPrice": 443.599415
+      "gbpChangePct": -0.504,
+      "gbpPrice": 441.548159
     },
     {
       "symbol": "JPM",
-      "price": 314.78,
-      "changePct": 93.627,
+      "price": 309.63,
+      "changePct": 92.664,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:02+00:00",
+      "observedAt": "2026-12-08T18:12:33+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -152799,6 +152927,14 @@
         {
           "date": "2026-12-04",
           "value": 317.850006
+        },
+        {
+          "date": "2026-12-07",
+          "value": 314.779999
+        },
+        {
+          "date": "2026-12-08",
+          "value": 309.630005
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -157873,19 +158009,27 @@
         {
           "date": "2026-12-04",
           "value": 245.144924
+        },
+        {
+          "date": "2026-12-07",
+          "value": 242.415187
+        },
+        {
+          "date": "2026-12-08",
+          "value": 238.018736
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -0.56,
-      "gbpPrice": 242.306212
+      "gbpChangePct": -1.814,
+      "gbpPrice": 238.012145
     },
     {
       "symbol": "AVGO",
-      "price": 310.22,
-      "changePct": 425.44,
+      "price": 308.57,
+      "changePct": 424.28,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:01+00:00",
+      "observedAt": "2026-12-08T18:12:33+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -162954,6 +163098,14 @@
         {
           "date": "2026-12-04",
           "value": 317.179993
+        },
+        {
+          "date": "2026-12-07",
+          "value": 310.220001
+        },
+        {
+          "date": "2026-12-08",
+          "value": 308.570007
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -168028,19 +168180,27 @@
         {
           "date": "2026-12-04",
           "value": 244.62817
+        },
+        {
+          "date": "2026-12-07",
+          "value": 238.903488
+        },
+        {
+          "date": "2026-12-08",
+          "value": 237.203894
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -7.452,
-      "gbpPrice": 238.79609
+      "gbpChangePct": -0.711,
+      "gbpPrice": 237.197325
     },
     {
       "symbol": "TSLA",
-      "price": 368.12,
-      "changePct": 5.002,
+      "price": 358.6,
+      "changePct": 0.64,
       "currency": "USD",
-      "observedAt": "2026-12-07T21:00:00+00:00",
+      "observedAt": "2026-12-08T18:12:34+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -173109,6 +173269,14 @@
         {
           "date": "2026-12-04",
           "value": 410.649994
+        },
+        {
+          "date": "2026-12-07",
+          "value": 368.119995
+        },
+        {
+          "date": "2026-12-08",
+          "value": 358.599915
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -178183,12 +178351,20 @@
         {
           "date": "2026-12-04",
           "value": 316.717822
+        },
+        {
+          "date": "2026-12-07",
+          "value": 283.492845
+        },
+        {
+          "date": "2026-12-08",
+          "value": 275.662879
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -2.938,
-      "gbpPrice": 283.365407
+      "gbpChangePct": -2.762,
+      "gbpPrice": 275.655316
     }
   ],
   "heatingOil": {
@@ -181078,13 +181254,13 @@
         "id": "petrol",
         "name": "Unleaded petrol",
         "symbol": "ULSP",
-        "price": 157.47,
+        "price": 153.62,
         "unit": "p/litre",
         "currency": "GBP",
-        "change": -4.49,
-        "changePct": -2.77,
-        "observedAt": "2026-11-30",
-        "date": "2026-11-30",
+        "change": -3.85,
+        "changePct": -2.44,
+        "observedAt": "2026-12-07",
+        "date": "2026-12-07",
         "history": [
           {
             "date": "2018-01-01",
@@ -183415,6 +183591,11 @@
             "date": "2026-11-30",
             "price": 157.47,
             "value": 157.47
+          },
+          {
+            "date": "2026-12-07",
+            "price": 153.62,
+            "value": 153.62
           }
         ],
         "source": "DESNZ weekly road fuel prices",
@@ -183425,13 +183606,13 @@
         "id": "diesel",
         "name": "Diesel",
         "symbol": "ULSD",
-        "price": 190.02,
+        "price": 187.44,
         "unit": "p/litre",
         "currency": "GBP",
-        "change": -3.27,
-        "changePct": -1.69,
-        "observedAt": "2026-11-30",
-        "date": "2026-11-30",
+        "change": -2.58,
+        "changePct": -1.36,
+        "observedAt": "2026-12-07",
+        "date": "2026-12-07",
         "history": [
           {
             "date": "2018-01-01",
@@ -185762,6 +185943,11 @@
             "date": "2026-11-30",
             "price": 190.02,
             "value": 190.02
+          },
+          {
+            "date": "2026-12-07",
+            "price": 187.44,
+            "value": 187.44
           }
         ],
         "source": "DESNZ weekly road fuel prices",
@@ -185769,11 +185955,11 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-08T01:55:18+00:00",
+    "updatedAt": "2026-12-08T18:12:38+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
-    "csvUrl": "https://assets.publishing.service.gov.uk/media/6b0d8b80c29db7468056c277/CSV__2018_-__.csv",
-    "latestObservation": "2026-11-30",
+    "csvUrl": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv",
+    "latestObservation": "2026-12-07",
     "geographicScope": "United Kingdom average",
     "unit": "pence per litre"
   },
@@ -199548,7 +199734,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-08T01:55:20+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-08T18:12:39+00:00",
     "supermarketIndex": {
       "vintage": "2026-W48",
       "publishedAt": "2026-12-04T15:30:19Z",
@@ -199570,306 +199756,306 @@
   },
   "news": [
     {
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy ",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-08T01:09:29+00:00"
-    },
-    {
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-08T00:00:20+00:00"
-    },
-    {
-      "title": "UK social media ban for under-16s to start on 26 May",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-07T22:30:03+00:00"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-07T21:16:30+00:00"
-    },
-    {
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-07T20:59:09+00:00"
+      "publishedAt": "2026-12-08T18:10:39+00:00"
     },
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-07T20:04:54+00:00"
-    },
-    {
-      "title": "Former South African football star found murdered in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-07T17:16:57+00:00"
-    },
-    {
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-07T17:08:23+00:00"
-    },
-    {
-      "title": "Bird flu (avian influenza): latest situation in England",
-      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T17:03:49Z"
-    },
-    {
-      "title": "Food and drink changes: preparing your businesses",
-      "url": "https://www.gov.uk/guidance/food-and-drink-changes-preparing-your-businesses",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T15:59:08Z"
-    },
-    {
-      "title": "Report calls for government spending transparency",
-      "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "publishedAt": "2026-12-07T15:36:27+00:00"
+      "publishedAt": "2026-12-08T17:54:28+00:00"
     },
     {
-      "title": "Pesticide changes for manufacturers",
-      "url": "https://www.gov.uk/guidance/pesticide-changes-for-manufacturers",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T15:24:10Z"
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T17:47:05+00:00"
     },
     {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-07T15:21:07+00:00"
+      "publishedAt": "2026-12-08T17:18:43+00:00"
     },
     {
-      "title": "I save £10k a year in childcare by crossing the border ",
-      "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-07T14:52:24+00:00"
-    },
-    {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-07T14:50:45+00:00"
-    },
-    {
-      "title": "Guidance: Businesses approved to export to the EU",
-      "url": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T14:47:29Z"
-    },
-    {
-      "title": "What does Bezos investment mean for Liverpool?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-07T14:06:15+00:00"
-    },
-    {
-      "title": "Guidance: Plant imports: authorised border control posts in the UK",
-      "url": "https://www.gov.uk/government/publications/plant-imports-authorised-border-control-posts-in-the-uk",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T14:00:00Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for January to March 2026",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-january-to-march-2026",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:53:18Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for October to December 2025",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-october-to-december-2025",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:52:42Z"
-    },
-    {
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-07T13:43:25+00:00"
+      "publishedAt": "2026-12-08T16:56:50+00:00"
     },
     {
-      "title": "Transparency data: Defra: spend control data for July to September 2025",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-july-to-september-2025",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:43:11Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for April to June 2025",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-april-to-june-2025",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:41:22Z"
-    },
-    {
-      "title": "What this remote location reveals about your energy bills",
-      "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-07T13:11:04+00:00"
-    },
-    {
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-07T13:10:26+00:00"
+      "publishedAt": "2026-12-08T16:42:33+00:00"
     },
     {
-      "title": "Official Statistics: Capital Grants 2026: applications, agreements and uptake statistics",
-      "url": "https://www.gov.uk/government/statistics/announcements/capital-grants-2026-applications-agreements-and-uptake-statistics",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:45:54Z"
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-08T15:59:24+00:00"
     },
     {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to March 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-march-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:24:38Z"
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T15:47:05+00:00"
     },
     {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to December 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-december-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:23:08Z"
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-08T15:16:32+00:00"
     },
     {
-      "title": "Submit tuberculosis (TB) test results using Sam",
-      "url": "https://www.gov.uk/guidance/sam-enrol-or-sign-in-to-submit-tuberculosis-tb-test-results",
+      "title": "Accredited official statistics: Livestock populations in the United Kingdom at 1 June 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/livestock-populations-in-the-united-kingdom-at-1-june-2026",
       "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:22:07Z"
+      "publishedAt": "2026-12-08T14:02:02Z"
     },
     {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to September 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-september-2027",
+      "title": "'Don't go without', says council in festive food offer",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T13:56:50+00:00"
+    },
+    {
+      "title": "Packaging waste protocols and AAIGs for reprocessors and exporters",
+      "url": "https://www.gov.uk/guidance/packaging-waste-protocols-and-aaigs-for-reprocessors-and-exporters",
       "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:22:05Z"
+      "publishedAt": "2026-12-08T13:42:41Z"
+    },
+    {
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T13:37:16+00:00"
+    },
+    {
+      "title": "Trump given NBA championship ring",
+      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T12:59:47+00:00"
+    },
+    {
+      "title": "Notify APHA about a bird gathering or apply for a licence",
+      "url": "https://www.gov.uk/guidance/apply-for-a-bird-gathering-licence",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:57:26Z"
+    },
+    {
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T12:40:14+00:00"
+    },
+    {
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-08T12:34:08+00:00"
+    },
+    {
+      "title": "Form: Bird gatherings: general licences for poultry and other captive birds",
+      "url": "https://www.gov.uk/government/publications/bird-gatherings-general-licence",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:28:03Z"
+    },
+    {
+      "title": "Export ungulates and captive-bred birds to the EU and Northern Ireland",
+      "url": "https://www.gov.uk/guidance/export-ungulates-and-captive-bred-birds-from-great-britain-to-the-eu",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:24:48Z"
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-08T12:18:11+00:00"
+    },
+    {
+      "title": "Check if you must comply with EPR for packaging",
+      "url": "https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:15:17Z"
+    },
+    {
+      "title": "Two reappointments to the Board of the Royal Botanic Gardens, Kew",
+      "url": "https://www.gov.uk/government/news/two-reappointments-to-the-board-of-the-royal-botanic-gardens-kew",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:01:15Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £25,000, April 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-25000-april-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:00:26Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £25,000, May 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-25000-may-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:58:45Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £25,000, June 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-25000-june-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:48:18Z"
+    },
+    {
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T11:35:44+00:00"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £500, April 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-500-april-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:23:49Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £500, May 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-500-may-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:21:56Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £500, June 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-500-june-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:19:13Z"
+    },
+    {
+      "title": "India to release bulk whisky held in trade tariff row",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-08T11:13:22+00:00"
     }
   ],
   "supplyNews": [
     {
+      "title": "Accredited official statistics: Livestock populations in the United Kingdom at 1 June 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/livestock-populations-in-the-united-kingdom-at-1-june-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T14:02:02Z"
+    },
+    {
+      "title": "Packaging waste protocols and AAIGs for reprocessors and exporters",
+      "url": "https://www.gov.uk/guidance/packaging-waste-protocols-and-aaigs-for-reprocessors-and-exporters",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T13:42:41Z"
+    },
+    {
+      "title": "Notify APHA about a bird gathering or apply for a licence",
+      "url": "https://www.gov.uk/guidance/apply-for-a-bird-gathering-licence",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:57:26Z"
+    },
+    {
+      "title": "Form: Bird gatherings: general licences for poultry and other captive birds",
+      "url": "https://www.gov.uk/government/publications/bird-gatherings-general-licence",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:28:03Z"
+    },
+    {
+      "title": "Export ungulates and captive-bred birds to the EU and Northern Ireland",
+      "url": "https://www.gov.uk/guidance/export-ungulates-and-captive-bred-birds-from-great-britain-to-the-eu",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:24:48Z"
+    },
+    {
+      "title": "Check if you must comply with EPR for packaging",
+      "url": "https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:15:17Z"
+    },
+    {
+      "title": "Two reappointments to the Board of the Royal Botanic Gardens, Kew",
+      "url": "https://www.gov.uk/government/news/two-reappointments-to-the-board-of-the-royal-botanic-gardens-kew",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:01:15Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £25,000, April 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-25000-april-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T12:00:26Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £25,000, May 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-25000-may-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:58:45Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £25,000, June 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-25000-june-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:48:18Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £500, April 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-500-april-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:23:49Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £500, May 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-500-may-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:21:56Z"
+    },
+    {
+      "title": "Transparency data: Defra: spending over £500, June 2026",
+      "url": "https://www.gov.uk/government/publications/defra-spending-over-500-june-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T11:19:13Z"
+    },
+    {
+      "title": "Animal gatherings: licences",
+      "url": "https://www.gov.uk/guidance/get-a-licence-to-hold-an-animal-gathering",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T10:00:03Z"
+    },
+    {
+      "title": "Bovine TB: how to spot and report the disease",
+      "url": "https://www.gov.uk/guidance/bovine-tb",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T10:00:03Z"
+    },
+    {
+      "title": "Report sheep and goat movements",
+      "url": "https://www.gov.uk/guidance/sheep-and-goat-keepers-how-to-report-animal-movements",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T10:00:03Z"
+    },
+    {
+      "title": "Keeping a pet pig or 'micropig'",
+      "url": "https://www.gov.uk/guidance/keeping-a-pet-pig-or-micropig",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T10:00:03Z"
+    },
+    {
+      "title": "Form: GEN02: Sam data fix request",
+      "url": "https://www.gov.uk/government/publications/gen02-sam-data-fix-request",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T10:00:03Z"
+    },
+    {
+      "title": "Contact Defra",
+      "url": "https://www.gov.uk/guidance/contact-defra",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-08T10:00:03Z"
+    },
+    {
       "title": "Bird flu (avian influenza): latest situation in England",
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
       "source": "DEFRA",
       "publishedAt": "2026-12-07T17:03:49Z"
-    },
-    {
-      "title": "Food and drink changes: preparing your businesses",
-      "url": "https://www.gov.uk/guidance/food-and-drink-changes-preparing-your-businesses",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T15:59:08Z"
-    },
-    {
-      "title": "Pesticide changes for manufacturers",
-      "url": "https://www.gov.uk/guidance/pesticide-changes-for-manufacturers",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T15:24:10Z"
-    },
-    {
-      "title": "Guidance: Businesses approved to export to the EU",
-      "url": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T14:47:29Z"
-    },
-    {
-      "title": "Guidance: Plant imports: authorised border control posts in the UK",
-      "url": "https://www.gov.uk/government/publications/plant-imports-authorised-border-control-posts-in-the-uk",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T14:00:00Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for January to March 2026",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-january-to-march-2026",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:53:18Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for October to December 2025",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-october-to-december-2025",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:52:42Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for July to September 2025",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-july-to-september-2025",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:43:11Z"
-    },
-    {
-      "title": "Transparency data: Defra: spend control data for April to June 2025",
-      "url": "https://www.gov.uk/government/publications/defra-spend-control-data-for-april-to-june-2025",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T13:41:22Z"
-    },
-    {
-      "title": "Official Statistics: Capital Grants 2026: applications, agreements and uptake statistics",
-      "url": "https://www.gov.uk/government/statistics/announcements/capital-grants-2026-applications-agreements-and-uptake-statistics",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:45:54Z"
-    },
-    {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to March 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-march-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:24:38Z"
-    },
-    {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to December 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-december-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:23:08Z"
-    },
-    {
-      "title": "Submit tuberculosis (TB) test results using Sam",
-      "url": "https://www.gov.uk/guidance/sam-enrol-or-sign-in-to-submit-tuberculosis-tb-test-results",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:22:07Z"
-    },
-    {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to September 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-september-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:22:05Z"
-    },
-    {
-      "title": "Accredited official statistics: Quarterly UK eggs statistics (data to June 2027)",
-      "url": "https://www.gov.uk/government/statistics/announcements/quarterly-uk-eggs-statistics-data-to-june-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T12:20:51Z"
-    },
-    {
-      "title": "Accredited official statistics: Agricultural land use in the United Kingdom at 1 June 2026",
-      "url": "https://www.gov.uk/government/statistics/announcements/agricultural-land-use-in-the-united-kingdom-at-1-june-2026",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T09:47:36Z"
-    },
-    {
-      "title": "Wholesale fruit and vegetable prices",
-      "url": "https://www.gov.uk/government/statistical-data-sets/wholesale-fruit-and-vegetable-prices-weekly-average",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T09:30:03Z"
-    },
-    {
-      "title": "Banana prices",
-      "url": "https://www.gov.uk/government/statistical-data-sets/banana-prices",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-07T09:30:03Z"
-    },
-    {
-      "title": "Timber Procurement Policy (TPP): prove legality and sustainability",
-      "url": "https://www.gov.uk/guidance/timber-procurement-policy-tpp-prove-legality-and-sustainablity",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-04T16:34:00Z"
-    },
-    {
-      "title": "Guidance: Timber certification schemes (Category A evidence): evaluation criteria",
-      "url": "https://www.gov.uk/government/publications/timber-certification-schemes-category-a-evidence-evaluation-criteria",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-04T16:33:48Z"
     }
   ],
   "foodInflationHistory": [
