@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:00:45+00:00",
-  "generatedAt": "2026-12-12T22:00:45+00:00",
+  "updatedAt": "2026-12-13T13:19:35+00:00",
+  "generatedAt": "2026-12-13T13:19:35+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:39+00:00"
+      "checkedAt": "2026-12-13T13:19:29+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:39+00:00"
+      "checkedAt": "2026-12-13T13:19:29+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:39+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:39+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:39+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:40+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:40+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:40+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:40+00:00"
+      "checkedAt": "2026-12-13T13:19:30+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:40+00:00"
+      "checkedAt": "2026-12-13T13:19:31+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-12T22:00:41+00:00",
+      "checkedAt": "2026-12-13T13:19:32+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:42+00:00",
+      "checkedAt": "2026-12-13T13:19:33+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv",
       "observationsImported": 467,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:44+00:00",
+      "checkedAt": "2026-12-13T13:19:34+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:44+00:00",
+      "checkedAt": "2026-12-13T13:19:34+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:45+00:00",
+      "checkedAt": "2026-12-13T13:19:34+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,12 +88,12 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-12T22:00:41+00:00",
+      "checkedAt": "2026-12-13T13:19:32+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2918,
       "eligibleSeries": 14,
       "convertedSeries": 14,
-      "convertedObservations": 18399,
+      "convertedObservations": 18400,
       "note": "USD-denominated commodities, Bitcoin and US shares receive GBP display values. Historical conversion uses the most recent GBP/USD daily close on or before each observation date; native USD source values are preserved. Index points and FX quotes remain in their natural units."
     }
   },
@@ -101,7 +101,7 @@
     "gold": {
       "symbol": "GC=F",
       "price": 3743.7,
-      "changePct": 109.755,
+      "changePct": 109.344,
       "currency": "USD",
       "observedAt": "2026-12-11T21:59:55+00:00",
       "history": [
@@ -10328,7 +10328,7 @@
     "silver": {
       "symbol": "SI=F",
       "price": 43.682,
-      "changePct": 97.121,
+      "changePct": 95.971,
       "currency": "USD",
       "observedAt": "2026-12-11T21:59:59+00:00",
       "history": [
@@ -15430,7 +15430,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 43.292
+          "value": 43.681999
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -20536,18 +20536,18 @@
         },
         {
           "date": "2026-12-11",
-          "value": 33.539618
+          "value": 33.841762
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": -0.302,
+      "gbpChangePct": 0.596,
       "gbpPrice": 33.814832
     },
     "brent": {
       "symbol": "BZ=F",
       "price": 83.04,
-      "changePct": 10.499,
+      "changePct": 11.628,
       "currency": "USD",
       "observedAt": "2026-12-11T21:59:33+00:00",
       "history": [
@@ -25653,7 +25653,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 84.769997
+          "value": 83.040001
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -30763,12 +30763,12 @@
         },
         {
           "date": "2026-12-11",
-          "value": 65.673873
+          "value": 64.333593
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per barrel",
-      "gbpChangePct": -4.96,
+      "gbpChangePct": -6.9,
       "gbpPrice": 64.282397
     }
   },
@@ -46112,10 +46112,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 47988.59,
-      "changePct": -4.211,
+      "price": 47739.81,
+      "changePct": 2.145,
       "currency": "USD",
-      "observedAt": "2026-12-12T22:00:36+00:00",
+      "observedAt": "2026-12-13T13:19:24+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53523,7 +53523,11 @@
         },
         {
           "date": "2026-12-12",
-          "value": 47988.589844
+          "value": 47602.0625
+        },
+        {
+          "date": "2026-12-13",
+          "value": 47739.808594
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -60937,13 +60941,17 @@
         },
         {
           "date": "2026-12-12",
-          "value": 37148.938289
+          "value": 36849.719652
+        },
+        {
+          "date": "2026-12-13",
+          "value": 36956.351691
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 2.174,
-      "gbpPrice": 37148.622078
+      "gbpChangePct": 0.289,
+      "gbpPrice": 36956.038086
     }
   },
   "fx": {
@@ -186375,7 +186383,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-12T22:00:42+00:00",
+    "updatedAt": "2026-12-13T13:19:33+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv",
@@ -200154,7 +200162,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-12T22:00:45+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-13T13:19:34+00:00",
     "supermarketIndex": {
       "vintage": "2026-W48",
       "publishedAt": "2026-12-04T15:30:19Z",
@@ -200176,10 +200184,106 @@
   },
   "news": [
     {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-12T21:08:28+00:00"
+      "publishedAt": "2026-12-13T11:33:40+00:00"
+    },
+    {
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T10:38:08+00:00"
+    },
+    {
+      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T07:13:08+00:00"
+    },
+    {
+      "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable ",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T07:12:23+00:00"
+    },
+    {
+      "title": "What we know about the deadly Serbia factory blast",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T06:34:05+00:00"
+    },
+    {
+      "title": "Too few applying for £350 heating subsidy, says MP",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T06:17:47+00:00"
+    },
+    {
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T06:01:25+00:00"
+    },
+    {
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T04:13:21+00:00"
+    },
+    {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T03:36:30+00:00"
+    },
+    {
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T02:25:54+00:00"
+    },
+    {
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T01:30:35+00:00"
+    },
+    {
+      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T00:33:20+00:00"
+    },
+    {
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T00:27:57+00:00"
+    },
+    {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US ",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T00:13:23+00:00"
+    },
+    {
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-13T00:03:30+00:00"
+    },
+    {
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-13T00:02:27+00:00"
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-12T22:59:55+00:00"
     },
     {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -200204,12 +200308,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-12T18:35:31+00:00"
-    },
-    {
-      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-12T17:59:21+00:00"
     },
     {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -200264,96 +200362,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-12T07:25:38+00:00"
-    },
-    {
-      "title": "Recycling centre looking to make Christmas more affordable",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-12T07:05:58+00:00"
-    },
-    {
-      "title": "Mechanics warn social media DIY car repairs can be dangerous",
-      "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-12T07:05:38+00:00"
-    },
-    {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-12T06:02:14+00:00"
-    },
-    {
-      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-12T03:26:49+00:00"
-    },
-    {
-      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-12T00:32:35+00:00"
-    },
-    {
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties ",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T23:37:14+00:00"
-    },
-    {
-      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T23:09:01+00:00"
-    },
-    {
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-11T21:49:15+00:00"
-    },
-    {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T20:56:01+00:00"
-    },
-    {
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T19:32:10+00:00"
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T18:56:18+00:00"
-    },
-    {
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T17:48:41+00:00"
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T17:03:26+00:00"
-    },
-    {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-11T16:43:48+00:00"
-    },
-    {
-      "title": "Fishing and Coastal Growth Fund",
-      "url": "https://www.gov.uk/guidance/fishing-and-coastal-growth-fund",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-11T16:35:36Z"
     }
   ],
   "supplyNews": [
