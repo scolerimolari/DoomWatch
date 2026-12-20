@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:03:40+00:00",
-  "generatedAt": "2026-12-20T12:03:40+00:00",
+  "updatedAt": "2026-12-20T17:16:32+00:00",
+  "generatedAt": "2026-12-20T17:16:32+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:36+00:00"
+      "checkedAt": "2026-12-20T17:16:24+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:36+00:00"
+      "checkedAt": "2026-12-20T17:16:25+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:36+00:00"
+      "checkedAt": "2026-12-20T17:16:25+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:36+00:00"
+      "checkedAt": "2026-12-20T17:16:25+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:36+00:00"
+      "checkedAt": "2026-12-20T17:16:25+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:37+00:00"
+      "checkedAt": "2026-12-20T17:16:25+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:37+00:00"
+      "checkedAt": "2026-12-20T17:16:25+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:37+00:00"
+      "checkedAt": "2026-12-20T17:16:26+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:37+00:00"
+      "checkedAt": "2026-12-20T17:16:26+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:37+00:00"
+      "checkedAt": "2026-12-20T17:16:26+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-20T12:03:38+00:00",
+      "checkedAt": "2026-12-20T17:16:28+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:39+00:00",
+      "checkedAt": "2026-12-20T17:16:30+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv",
       "observationsImported": 468,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:39+00:00",
+      "checkedAt": "2026-12-20T17:16:32+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:39+00:00",
+      "checkedAt": "2026-12-20T17:16:32+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:40+00:00",
+      "checkedAt": "2026-12-20T17:16:32+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,7 +88,7 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-20T12:03:38+00:00",
+      "checkedAt": "2026-12-20T17:16:28+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2772,
       "eligibleSeries": 14,
@@ -46292,10 +46292,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 46449.29,
-      "changePct": -0.919,
+      "price": 46773.85,
+      "changePct": -0.227,
       "currency": "USD",
-      "observedAt": "2026-12-20T12:03:31+00:00",
+      "observedAt": "2026-12-20T17:16:19+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53735,7 +53735,7 @@
         },
         {
           "date": "2026-12-20",
-          "value": 46449.289062
+          "value": 46773.851562
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61181,13 +61181,13 @@
         },
         {
           "date": "2026-12-20",
-          "value": 36367.919842
+          "value": 36622.039189
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.27,
-      "gbpPrice": 36368.06295
+      "gbpChangePct": -0.58,
+      "gbpPrice": 36622.181334
     }
   },
   "fx": {
@@ -187105,7 +187105,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-20T12:03:39+00:00",
+    "updatedAt": "2026-12-20T17:16:30+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv",
@@ -204124,7 +204124,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-20T12:03:40+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-20T17:16:32+00:00",
     "supermarketIndex": {
       "vintage": "2026-W50",
       "publishedAt": "2026-12-14T17:36:07Z",
@@ -204146,13 +204146,43 @@
   },
   "news": [
     {
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-20T17:12:28+00:00"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-20T15:59:49+00:00"
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-20T15:50:30+00:00"
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-20T15:29:13+00:00"
+    },
+    {
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-20T13:11:23+00:00"
+    },
+    {
       "title": "Jordan executes three men over deadly church shooting",
       "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-20T11:32:25+00:00"
     },
     {
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-20T11:14:22+00:00"
@@ -204180,12 +204210,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-20T05:26:43+00:00"
-    },
-    {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-20T04:15:07+00:00"
     },
     {
       "title": "Serbia seeks international help to investigate factory explosion ",
@@ -204224,40 +204248,16 @@
       "publishedAt": "2026-12-19T23:05:29+00:00"
     },
     {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T20:38:17+00:00"
-    },
-    {
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-19T19:12:38+00:00"
     },
     {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T19:07:20+00:00"
-    },
-    {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-19T17:22:40+00:00"
-    },
-    {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T15:59:59+00:00"
-    },
-    {
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T13:01:23+00:00"
     },
     {
       "title": "UK secures £1.2 billion in fishing quota deals for 2027",
@@ -204278,12 +204278,6 @@
       "publishedAt": "2026-12-19T09:01:46+00:00"
     },
     {
-      "title": "US says thousands of Somali refugees could be deported",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T07:27:23+00:00"
-    },
-    {
       "title": "Is it still affordable to study in Bristol?",
       "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -204302,12 +204296,6 @@
       "publishedAt": "2026-12-19T06:39:30+00:00"
     },
     {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T04:47:47+00:00"
-    },
-    {
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -204324,6 +204312,18 @@
       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-19T00:16:22+00:00"
+    },
+    {
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-18T18:43:34Z"
+    },
+    {
+      "title": "Decision: Fisheries: bilateral agreement with the Faroe Islands for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-18T16:45:25Z"
     }
   ],
   "supplyNews": [
