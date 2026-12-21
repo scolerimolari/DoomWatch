@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:28:24+00:00",
-  "generatedAt": "2026-12-21T05:28:24+00:00",
+  "updatedAt": "2026-12-21T15:01:22+00:00",
+  "generatedAt": "2026-12-21T15:01:22+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:20+00:00"
+      "checkedAt": "2026-12-21T15:01:17+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:20+00:00"
+      "checkedAt": "2026-12-21T15:01:17+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:20+00:00"
+      "checkedAt": "2026-12-21T15:01:17+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:21+00:00"
+      "checkedAt": "2026-12-21T15:01:18+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-21T05:28:23+00:00",
+      "checkedAt": "2026-12-21T15:01:20+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:23+00:00",
+      "checkedAt": "2026-12-21T15:01:20+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv",
       "observationsImported": 468,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:24+00:00",
+      "checkedAt": "2026-12-21T15:01:21+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:24+00:00",
+      "checkedAt": "2026-12-21T15:01:21+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,32 +78,32 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:24+00:00",
+      "checkedAt": "2026-12-21T15:01:22+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
-      "latestVintage": "2026-W50",
-      "recordsImported": 990,
+      "latestVintage": "2026-W51",
+      "recordsImported": 1080,
       "note": "Weekly UK online shelf-price index for Tesco, Sainsbury's, Asda and Aldi. Aggregate index only; not individual product prices, household spending or ONS CPI. Credit Yappman Data, CC BY 4.0."
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:28:23+00:00",
+      "checkedAt": "2026-12-21T15:01:20+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
-      "latestRate": 1.2774,
+      "latestRate": 1.28,
       "eligibleSeries": 14,
       "convertedSeries": 14,
-      "convertedObservations": 18476,
+      "convertedObservations": 18486,
       "note": "USD-denominated commodities, Bitcoin and US shares receive GBP display values. Historical conversion uses the most recent GBP/USD daily close on or before each observation date; native USD source values are preserved. Index points and FX quotes remain in their natural units."
     }
   },
   "commodities": {
     "gold": {
       "symbol": "GC=F",
-      "price": 3679.7,
-      "changePct": 105.719,
+      "price": 3651.4,
+      "changePct": 104.137,
       "currency": "USD",
-      "observedAt": "2026-12-21T05:18:09+00:00",
+      "observedAt": "2026-12-21T14:51:15+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -5231,7 +5231,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 3679.699951
+          "value": 3651.399902
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -10365,20 +10365,20 @@
         },
         {
           "date": "2026-12-21",
-          "value": 2880.542425
+          "value": 2852.765381
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 0.19,
-      "gbpPrice": 2880.616878
+      "gbpChangePct": -0.776,
+      "gbpPrice": 2852.65625
     },
     "silver": {
       "symbol": "SI=F",
-      "price": 43.33,
-      "changePct": 92.561,
+      "price": 42.435,
+      "changePct": 88.583,
       "currency": "USD",
-      "observedAt": "2026-12-21T05:18:03+00:00",
+      "observedAt": "2026-12-21T14:51:13+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -15502,7 +15502,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 43.330002
+          "value": 42.435001
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -20632,20 +20632,20 @@
         },
         {
           "date": "2026-12-21",
-          "value": 33.919589
+          "value": 33.153614
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 1.509,
-      "gbpPrice": 33.920463
+      "gbpChangePct": -0.783,
+      "gbpPrice": 33.152344
     },
     "brent": {
       "symbol": "BZ=F",
-      "price": 88.27,
-      "changePct": 19.316,
+      "price": 88.59,
+      "changePct": 19.749,
       "currency": "USD",
-      "observedAt": "2026-12-21T05:06:30+00:00",
+      "observedAt": "2026-12-21T14:51:06+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -25773,7 +25773,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 88.269997
+          "value": 88.589996
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -30907,22 +30907,22 @@
         },
         {
           "date": "2026-12-21",
-          "value": 69.099512
+          "value": 69.213584
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per barrel",
-      "gbpChangePct": -1.806,
-      "gbpPrice": 69.1013
+      "gbpChangePct": -1.644,
+      "gbpPrice": 69.210938
     }
   },
   "indices": {
     "sp500": {
       "symbol": "^GSPC",
-      "price": 7301.33,
-      "changePct": 58.016,
+      "price": 7331.33,
+      "changePct": 57.689,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:40:32+00:00",
+      "observedAt": "2026-12-21T15:01:17+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -36031,6 +36031,10 @@
         {
           "date": "2026-12-18",
           "value": 7301.330078
+        },
+        {
+          "date": "2026-12-21",
+          "value": 7331.330078
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -36040,10 +36044,10 @@
     },
     "nasdaq": {
       "symbol": "^IXIC",
-      "price": 24888.18,
-      "changePct": 64.065,
+      "price": 24952.527,
+      "changePct": 62.652,
       "currency": "USD",
-      "observedAt": "2026-12-18T22:15:59+00:00",
+      "observedAt": "2026-12-21T15:01:16+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -41152,6 +41156,10 @@
         {
           "date": "2026-12-18",
           "value": 24888.179688
+        },
+        {
+          "date": "2026-12-21",
+          "value": 24952.527344
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -41161,10 +41169,10 @@
     },
     "ftse100": {
       "symbol": "^FTSE",
-      "price": 10684.84,
-      "changePct": 46.974,
+      "price": 10689.4,
+      "changePct": 46.482,
       "currency": "GBP",
-      "observedAt": "2026-12-18T16:35:29+00:00",
+      "observedAt": "2026-12-21T14:46:17+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -46305,6 +46313,10 @@
         {
           "date": "2026-12-18",
           "value": 10684.799805
+        },
+        {
+          "date": "2026-12-21",
+          "value": 10689.400391
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -46316,10 +46328,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 45561.85,
-      "changePct": -6.896,
+      "price": 45092.36,
+      "changePct": -7.856,
       "currency": "USD",
-      "observedAt": "2026-12-21T05:28:15+00:00",
+      "observedAt": "2026-12-21T15:01:15+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53759,11 +53771,11 @@
         },
         {
           "date": "2026-12-20",
-          "value": 46608.660156
+          "value": 46406.328125
         },
         {
           "date": "2026-12-21",
-          "value": 45561.851562
+          "value": 45092.359375
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61209,26 +61221,26 @@
         },
         {
           "date": "2026-12-20",
-          "value": 36492.700981
+          "value": 36334.283161
         },
         {
           "date": "2026-12-21",
-          "value": 35666.725035
+          "value": 35229.754401
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -2.263,
-      "gbpPrice": 35667.645217
+      "gbpChangePct": -3.04,
+      "gbpPrice": 35228.40625
     }
   },
   "fx": {
     "GBPUSD": {
       "symbol": "GBPUSD=X",
-      "price": 1.2774,
-      "changePct": -3.301,
+      "price": 1.28,
+      "changePct": -3.104,
       "currency": "USD",
-      "observedAt": "2026-12-21T05:28:11+00:00",
+      "observedAt": "2026-12-21T15:01:09+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -66552,7 +66564,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 1.277433
+          "value": 1.279951
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -66562,10 +66574,10 @@
     },
     "GBPEUR": {
       "symbol": "GBPEUR=X",
-      "price": 1.1955,
-      "changePct": 2.075,
+      "price": 1.1939,
+      "changePct": 1.938,
       "currency": "EUR",
-      "observedAt": "2026-12-21T05:28:11+00:00",
+      "observedAt": "2026-12-21T15:00:09+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -71873,7 +71885,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 1.1955
+          "value": 1.1939
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -71883,10 +71895,10 @@
     },
     "EURUSD": {
       "symbol": "EURUSD=X",
-      "price": 1.0684,
-      "changePct": -5.267,
+      "price": 1.0717,
+      "changePct": -4.974,
       "currency": "USD",
-      "observedAt": "2026-12-21T05:28:11+00:00",
+      "observedAt": "2026-12-21T15:01:09+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -77190,7 +77202,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 1.068376
+          "value": 1.071697
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -77202,10 +77214,10 @@
   "stocks": [
     {
       "symbol": "AAPL",
-      "price": 337.76,
-      "changePct": 97.359,
+      "price": 340.235,
+      "changePct": 96.679,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:00+00:00",
+      "observedAt": "2026-12-21T15:01:17+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -82314,6 +82326,10 @@
         {
           "date": "2026-12-18",
           "value": 337.76001
+        },
+        {
+          "date": "2026-12-21",
+          "value": 340.234985
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -87428,19 +87444,23 @@
         {
           "date": "2026-12-18",
           "value": 264.033841
+        },
+        {
+          "date": "2026-12-21",
+          "value": 265.818758
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 2.491,
-      "gbpPrice": 264.412087
+      "gbpChangePct": 0.676,
+      "gbpPrice": 265.808594
     },
     {
       "symbol": "MSFT",
-      "price": 452.15,
-      "changePct": 39.639,
+      "price": 462.05,
+      "changePct": 41.174,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:01+00:00",
+      "observedAt": "2026-12-21T15:01:16+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -92549,6 +92569,10 @@
         {
           "date": "2026-12-18",
           "value": 452.149994
+        },
+        {
+          "date": "2026-12-21",
+          "value": 462.049988
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -97663,19 +97687,23 @@
         {
           "date": "2026-12-18",
           "value": 353.454808
+        },
+        {
+          "date": "2026-12-21",
+          "value": 360.990372
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 2.692,
-      "gbpPrice": 353.961171
+      "gbpChangePct": 2.132,
+      "gbpPrice": 360.976562
     },
     {
       "symbol": "NVDA",
-      "price": 141.22,
-      "changePct": 407.967,
+      "price": 141.372,
+      "changePct": 386.232,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:01+00:00",
+      "observedAt": "2026-12-21T15:01:18+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -102784,6 +102812,10 @@
         {
           "date": "2026-12-18",
           "value": 141.220001
+        },
+        {
+          "date": "2026-12-21",
+          "value": 141.371994
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -107898,19 +107930,23 @@
         {
           "date": "2026-12-18",
           "value": 110.394535
+        },
+        {
+          "date": "2026-12-21",
+          "value": 110.451099
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 2.249,
-      "gbpPrice": 110.552685
+      "gbpChangePct": 0.051,
+      "gbpPrice": 110.446875
     },
     {
       "symbol": "AMZN",
-      "price": 264.38,
-      "changePct": 55.501,
+      "price": 269.06,
+      "changePct": 57.883,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:01+00:00",
+      "observedAt": "2026-12-21T15:01:17+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -113019,6 +113055,10 @@
         {
           "date": "2026-12-18",
           "value": 264.380005
+        },
+        {
+          "date": "2026-12-21",
+          "value": 269.059998
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -118133,19 +118173,23 @@
         {
           "date": "2026-12-18",
           "value": 206.671205
+        },
+        {
+          "date": "2026-12-21",
+          "value": 210.211171
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 1.654,
-      "gbpPrice": 206.967277
+      "gbpChangePct": 1.713,
+      "gbpPrice": 210.203125
     },
     {
       "symbol": "GOOGL",
-      "price": 282.49,
-      "changePct": 99.323,
+      "price": 293.7,
+      "changePct": 104.708,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:02+00:00",
+      "observedAt": "2026-12-21T15:01:18+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -123254,6 +123298,10 @@
         {
           "date": "2026-12-18",
           "value": 282.48999
+        },
+        {
+          "date": "2026-12-21",
+          "value": 293.700012
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -128368,19 +128416,23 @@
         {
           "date": "2026-12-18",
           "value": 220.828147
+        },
+        {
+          "date": "2026-12-21",
+          "value": 229.461918
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.667,
-      "gbpPrice": 221.144512
+      "gbpChangePct": 3.91,
+      "gbpPrice": 229.453125
     },
     {
       "symbol": "META",
-      "price": 712.46,
-      "changePct": 113.446,
+      "price": 735.16,
+      "changePct": 119.976,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:00+00:00",
+      "observedAt": "2026-12-21T15:01:18+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -133489,6 +133541,10 @@
         {
           "date": "2026-12-18",
           "value": 712.460022
+        },
+        {
+          "date": "2026-12-21",
+          "value": 735.159973
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -138603,19 +138659,23 @@
         {
           "date": "2026-12-18",
           "value": 556.944429
+        },
+        {
+          "date": "2026-12-21",
+          "value": 574.365716
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.979,
-      "gbpPrice": 557.742289
+      "gbpChangePct": 3.128,
+      "gbpPrice": 574.34375
     },
     {
       "symbol": "BRK-B",
-      "price": 576.17,
-      "changePct": 96.203,
+      "price": 576.79,
+      "changePct": 96.696,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:01:54+00:00",
+      "observedAt": "2026-12-21T15:01:18+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -143724,6 +143784,10 @@
         {
           "date": "2026-12-18",
           "value": 576.169983
+        },
+        {
+          "date": "2026-12-21",
+          "value": 576.789978
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -148838,19 +148902,23 @@
         {
           "date": "2026-12-18",
           "value": 450.403745
+        },
+        {
+          "date": "2026-12-21",
+          "value": 450.634421
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 1.432,
-      "gbpPrice": 451.049006
+      "gbpChangePct": 0.051,
+      "gbpPrice": 450.617187
     },
     {
       "symbol": "JPM",
-      "price": 304.23,
-      "changePct": 94.074,
+      "price": 304.27,
+      "changePct": 94.932,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:03+00:00",
+      "observedAt": "2026-12-21T15:01:16+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -153959,6 +154027,10 @@
         {
           "date": "2026-12-18",
           "value": 304.230011
+        },
+        {
+          "date": "2026-12-21",
+          "value": 304.269989
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -159073,19 +159145,23 @@
         {
           "date": "2026-12-18",
           "value": 237.822761
+        },
+        {
+          "date": "2026-12-21",
+          "value": 237.720029
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.855,
-      "gbpPrice": 238.163457
+      "gbpChangePct": -0.043,
+      "gbpPrice": 237.710937
     },
     {
       "symbol": "AVGO",
-      "price": 391.05,
-      "changePct": 515.866,
+      "price": 393.94,
+      "changePct": 509.588,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:01+00:00",
+      "observedAt": "2026-12-21T15:01:18+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -164194,6 +164270,10 @@
         {
           "date": "2026-12-18",
           "value": 391.049988
+        },
+        {
+          "date": "2026-12-21",
+          "value": 393.940002
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -169308,19 +169388,23 @@
         {
           "date": "2026-12-18",
           "value": 305.691696
+        },
+        {
+          "date": "2026-12-21",
+          "value": 307.777409
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.264,
-      "gbpPrice": 306.129638
+      "gbpChangePct": 0.682,
+      "gbpPrice": 307.765625
     },
     {
       "symbol": "TSLA",
-      "price": 393.33,
-      "changePct": 26.531,
+      "price": 395.84,
+      "changePct": 26.53,
       "currency": "USD",
-      "observedAt": "2026-12-18T21:00:00+00:00",
+      "observedAt": "2026-12-21T15:01:19+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -174429,6 +174513,10 @@
         {
           "date": "2026-12-18",
           "value": 393.329987
+        },
+        {
+          "date": "2026-12-21",
+          "value": 395.839996
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -179543,12 +179631,16 @@
         {
           "date": "2026-12-18",
           "value": 307.474017
+        },
+        {
+          "date": "2026-12-21",
+          "value": 309.261836
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 4.34,
-      "gbpPrice": 307.914514
+      "gbpChangePct": 0.581,
+      "gbpPrice": 309.25
     }
   ],
   "heatingOil": {
@@ -187149,7 +187241,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-21T05:28:23+00:00",
+    "updatedAt": "2026-12-21T15:01:20+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv",
@@ -204166,216 +204258,1908 @@
         "left": null,
         "relinked": null,
         "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "alcohol",
+        "level": 96.4567,
+        "weekOnWeekPct": -0.2755,
+        "fourWeekPct": -2.0311,
+        "matched": 5402,
+        "matchedShare": 0.9956,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "baby",
+        "level": 99.7035,
+        "weekOnWeekPct": -0.2502,
+        "fourWeekPct": -0.0859,
+        "matched": 2671,
+        "matchedShare": 0.9959,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "bread-cereals",
+        "level": 100.1703,
+        "weekOnWeekPct": -0.0443,
+        "fourWeekPct": 0.1803,
+        "matched": 7492,
+        "matchedShare": 0.9868,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "dairy-eggs",
+        "level": 100.9619,
+        "weekOnWeekPct": 0.1755,
+        "fourWeekPct": 0.4408,
+        "matched": 2977,
+        "matchedShare": 0.992,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "fish",
+        "level": 100.5894,
+        "weekOnWeekPct": -0.0351,
+        "fourWeekPct": 0.3086,
+        "matched": 1150,
+        "matchedShare": 0.9796,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "food-other",
+        "level": 99.4823,
+        "weekOnWeekPct": -0.0695,
+        "fourWeekPct": -0.3196,
+        "matched": 15078,
+        "matchedShare": 0.9868,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "fruit",
+        "level": 100.2124,
+        "weekOnWeekPct": -0.023,
+        "fourWeekPct": 0.1352,
+        "matched": 1787,
+        "matchedShare": 0.9889,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "household",
+        "level": 100.2166,
+        "weekOnWeekPct": 0.0024,
+        "fourWeekPct": -0.1643,
+        "matched": 3688,
+        "matchedShare": 0.9877,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "meat",
+        "level": 99.7769,
+        "weekOnWeekPct": -0.0164,
+        "fourWeekPct": -0.2779,
+        "matched": 2760,
+        "matchedShare": 0.963,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "oils-fats",
+        "level": 102.4606,
+        "weekOnWeekPct": 0.6618,
+        "fourWeekPct": 0.2572,
+        "matched": 318,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "other",
+        "level": 94.733,
+        "weekOnWeekPct": -0.7217,
+        "fourWeekPct": -0.4787,
+        "matched": 2022,
+        "matchedShare": 0.9656,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "personal-care",
+        "level": 99.3013,
+        "weekOnWeekPct": 0.038,
+        "fourWeekPct": -0.1598,
+        "matched": 14193,
+        "matchedShare": 0.9721,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "pet",
+        "level": 99.2445,
+        "weekOnWeekPct": -0.039,
+        "fourWeekPct": -0.6413,
+        "matched": 2657,
+        "matchedShare": 0.9852,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "soft-drinks",
+        "level": 99.9106,
+        "weekOnWeekPct": 0.0009,
+        "fourWeekPct": 0.2942,
+        "matched": 5593,
+        "matchedShare": 0.9948,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "sugar-confectionery",
+        "level": 98.3627,
+        "weekOnWeekPct": -0.0335,
+        "fourWeekPct": -0.1183,
+        "matched": 5254,
+        "matchedShare": 0.9751,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "class",
+        "retailer": "",
+        "class": "vegetables",
+        "level": 100.8395,
+        "weekOnWeekPct": 0.229,
+        "fourWeekPct": 0.3708,
+        "matched": 1743,
+        "matchedShare": 0.9678,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "headline",
+        "retailer": "",
+        "class": "",
+        "level": 99.2793,
+        "weekOnWeekPct": -0.0759,
+        "fourWeekPct": -0.2764,
+        "matched": 74786,
+        "matchedShare": 0.9829,
+        "status": "ok",
+        "entered": 854,
+        "left": 1298,
+        "relinked": 0,
+        "missingPackSize": 21
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer",
+        "retailer": "aldi",
+        "class": "",
+        "level": 96.5406,
+        "weekOnWeekPct": -0.4195,
+        "fourWeekPct": -1.5143,
+        "matched": 3749,
+        "matchedShare": 0.9773,
+        "status": "ok",
+        "entered": 51,
+        "left": 87,
+        "relinked": 0,
+        "missingPackSize": 2
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer",
+        "retailer": "asda",
+        "class": "",
+        "level": 99.5412,
+        "weekOnWeekPct": -0.0446,
+        "fourWeekPct": -0.0684,
+        "matched": 20840,
+        "matchedShare": 0.994,
+        "status": "ok",
+        "entered": 49,
+        "left": 125,
+        "relinked": 0,
+        "missingPackSize": 0
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer",
+        "retailer": "sainsburys",
+        "class": "",
+        "level": 100.5467,
+        "weekOnWeekPct": 0.1418,
+        "fourWeekPct": 0.3651,
+        "matched": 26112,
+        "matchedShare": 0.9779,
+        "status": "ok",
+        "entered": 419,
+        "left": 590,
+        "relinked": 0,
+        "missingPackSize": 17
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer",
+        "retailer": "tesco",
+        "class": "",
+        "level": 100.5438,
+        "weekOnWeekPct": 0.0194,
+        "fourWeekPct": 0.1228,
+        "matched": 24085,
+        "matchedShare": 0.9798,
+        "status": "ok",
+        "entered": 335,
+        "left": 496,
+        "relinked": 0,
+        "missingPackSize": 2
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "alcohol",
+        "level": 91.5885,
+        "weekOnWeekPct": -0.8738,
+        "fourWeekPct": -6.1779,
+        "matched": 313,
+        "matchedShare": 0.9843,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "baby",
+        "level": 97.982,
+        "weekOnWeekPct": -1.0548,
+        "fourWeekPct": -1.1289,
+        "matched": 77,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "bread-cereals",
+        "level": 98.0253,
+        "weekOnWeekPct": -0.2996,
+        "fourWeekPct": -0.7483,
+        "matched": 487,
+        "matchedShare": 0.9838,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "dairy-eggs",
+        "level": 98.8798,
+        "weekOnWeekPct": -0.7636,
+        "fourWeekPct": -0.829,
+        "matched": 269,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "fish",
+        "level": 98.0766,
+        "weekOnWeekPct": -0.6403,
+        "fourWeekPct": -1.5525,
+        "matched": 106,
+        "matchedShare": 0.9725,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "food-other",
+        "level": 95.1882,
+        "weekOnWeekPct": -0.4162,
+        "fourWeekPct": -2.3192,
+        "matched": 908,
+        "matchedShare": 0.9837,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "fruit",
+        "level": 100.5646,
+        "weekOnWeekPct": 0.0557,
+        "fourWeekPct": -0.3401,
+        "matched": 150,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "household",
+        "level": 99.6375,
+        "weekOnWeekPct": -0.292,
+        "fourWeekPct": -0.506,
+        "matched": 94,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "meat",
+        "level": 98.7747,
+        "weekOnWeekPct": -0.3551,
+        "fourWeekPct": 0.634,
+        "matched": 432,
+        "matchedShare": 0.9412,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "oils-fats",
+        "level": 100.0,
+        "weekOnWeekPct": null,
+        "fourWeekPct": 0,
+        "matched": 1,
+        "matchedShare": 1,
+        "status": "carried",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "other",
+        "level": 83.9959,
+        "weekOnWeekPct": -1.8506,
+        "fourWeekPct": 0.1668,
+        "matched": 24,
+        "matchedShare": 0.9231,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "personal-care",
+        "level": 97.672,
+        "weekOnWeekPct": 0.1967,
+        "fourWeekPct": -0.4368,
+        "matched": 80,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "pet",
+        "level": 97.8697,
+        "weekOnWeekPct": 0,
+        "fourWeekPct": -1.2041,
+        "matched": 38,
+        "matchedShare": 0.9744,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "soft-drinks",
+        "level": 99.4438,
+        "weekOnWeekPct": -0.3393,
+        "fourWeekPct": -0.5109,
+        "matched": 223,
+        "matchedShare": 0.9867,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "sugar-confectionery",
+        "level": 93.1876,
+        "weekOnWeekPct": -0.4727,
+        "fourWeekPct": -1.6134,
+        "matched": 379,
+        "matchedShare": 0.9743,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "aldi",
+        "class": "vegetables",
+        "level": 99.6167,
+        "weekOnWeekPct": 0.2195,
+        "fourWeekPct": -0.4767,
+        "matched": 168,
+        "matchedShare": 0.9282,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "alcohol",
+        "level": 94.7078,
+        "weekOnWeekPct": -0.2278,
+        "fourWeekPct": -1.7616,
+        "matched": 1388,
+        "matchedShare": 0.9986,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "baby",
+        "level": 99.9476,
+        "weekOnWeekPct": 0,
+        "fourWeekPct": 0.5648,
+        "matched": 798,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "bread-cereals",
+        "level": 100.8415,
+        "weekOnWeekPct": -0.0599,
+        "fourWeekPct": 0.6355,
+        "matched": 2019,
+        "matchedShare": 0.9912,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "dairy-eggs",
+        "level": 103.819,
+        "weekOnWeekPct": 1.164,
+        "fourWeekPct": 1.9149,
+        "matched": 740,
+        "matchedShare": 0.9893,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "fish",
+        "level": 101.2915,
+        "weekOnWeekPct": 0.2296,
+        "fourWeekPct": 1.5637,
+        "matched": 223,
+        "matchedShare": 0.9911,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "food-other",
+        "level": 101.2514,
+        "weekOnWeekPct": -0.0014,
+        "fourWeekPct": 0.2212,
+        "matched": 4004,
+        "matchedShare": 0.9973,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "fruit",
+        "level": 99.3566,
+        "weekOnWeekPct": -0.1771,
+        "fourWeekPct": 0.3662,
+        "matched": 359,
+        "matchedShare": 0.9945,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "household",
+        "level": 100.8258,
+        "weekOnWeekPct": 0.0867,
+        "fourWeekPct": -0.0412,
+        "matched": 1000,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "meat",
+        "level": 97.8674,
+        "weekOnWeekPct": -0.0551,
+        "fourWeekPct": -2.3292,
+        "matched": 499,
+        "matchedShare": 0.9708,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "oils-fats",
+        "level": 103.8909,
+        "weekOnWeekPct": 2.0074,
+        "fourWeekPct": 0.796,
+        "matched": 74,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "other",
+        "level": 97.3452,
+        "weekOnWeekPct": -1.0281,
+        "fourWeekPct": -1.6264,
+        "matched": 817,
+        "matchedShare": 0.9963,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "personal-care",
+        "level": 98.9456,
+        "weekOnWeekPct": -0.1695,
+        "fourWeekPct": -0.3495,
+        "matched": 4626,
+        "matchedShare": 0.9912,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "pet",
+        "level": 99.1411,
+        "weekOnWeekPct": -0.0783,
+        "fourWeekPct": -1.227,
+        "matched": 885,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "soft-drinks",
+        "level": 98.5986,
+        "weekOnWeekPct": 0.0782,
+        "fourWeekPct": 0.7863,
+        "matched": 1494,
+        "matchedShare": 0.9993,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "sugar-confectionery",
+        "level": 98.8634,
+        "weekOnWeekPct": -0.0658,
+        "fourWeekPct": 0.2283,
+        "matched": 1505,
+        "matchedShare": 0.9901,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "asda",
+        "class": "vegetables",
+        "level": 100.9857,
+        "weekOnWeekPct": 0.3559,
+        "fourWeekPct": 0.5954,
+        "matched": 409,
+        "matchedShare": 0.9832,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "alcohol",
+        "level": 99.8054,
+        "weekOnWeekPct": 0.0073,
+        "fourWeekPct": -0.0429,
+        "matched": 1844,
+        "matchedShare": 0.9951,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "baby",
+        "level": 100.2561,
+        "weekOnWeekPct": 0.0585,
+        "fourWeekPct": -0.0951,
+        "matched": 735,
+        "matchedShare": 0.9906,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "bread-cereals",
+        "level": 101.0557,
+        "weekOnWeekPct": 0.157,
+        "fourWeekPct": 0.6816,
+        "matched": 2401,
+        "matchedShare": 0.978,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "dairy-eggs",
+        "level": 100.885,
+        "weekOnWeekPct": 0.1809,
+        "fourWeekPct": 0.4796,
+        "matched": 928,
+        "matchedShare": 0.9851,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "fish",
+        "level": 102.0032,
+        "weekOnWeekPct": 0.3419,
+        "fourWeekPct": 1.4297,
+        "matched": 385,
+        "matchedShare": 0.9747,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "food-other",
+        "level": 101.0699,
+        "weekOnWeekPct": 0.1633,
+        "fourWeekPct": 0.7062,
+        "matched": 4798,
+        "matchedShare": 0.9764,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "fruit",
+        "level": 100.5821,
+        "weekOnWeekPct": 0.0671,
+        "fourWeekPct": 0.5119,
+        "matched": 659,
+        "matchedShare": 0.9807,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "household",
+        "level": 99.7159,
+        "weekOnWeekPct": 0.2154,
+        "fourWeekPct": -0.201,
+        "matched": 1402,
+        "matchedShare": 0.975,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "meat",
+        "level": 101.6919,
+        "weekOnWeekPct": 0.2262,
+        "fourWeekPct": 0.5143,
+        "matched": 853,
+        "matchedShare": 0.9457,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "oils-fats",
+        "level": 100.3,
+        "weekOnWeekPct": -0.0088,
+        "fourWeekPct": -0.1027,
+        "matched": 169,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "other",
+        "level": 99.5037,
+        "weekOnWeekPct": 0.079,
+        "fourWeekPct": -0.0093,
+        "matched": 379,
+        "matchedShare": 0.9743,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "personal-care",
+        "level": 100.003,
+        "weekOnWeekPct": 0.0636,
+        "fourWeekPct": -0.0456,
+        "matched": 5735,
+        "matchedShare": 0.983,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "pet",
+        "level": 99.6289,
+        "weekOnWeekPct": -0.0884,
+        "fourWeekPct": -0.1446,
+        "matched": 1135,
+        "matchedShare": 0.9726,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "soft-drinks",
+        "level": 100.7108,
+        "weekOnWeekPct": 0.18,
+        "fourWeekPct": 0.7353,
+        "matched": 2182,
+        "matchedShare": 0.9918,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "sugar-confectionery",
+        "level": 100.8477,
+        "weekOnWeekPct": 0.4066,
+        "fourWeekPct": 0.6854,
+        "matched": 1855,
+        "matchedShare": 0.9527,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "sainsburys",
+        "class": "vegetables",
+        "level": 101.9952,
+        "weekOnWeekPct": 0.3186,
+        "fourWeekPct": 1.2882,
+        "matched": 652,
+        "matchedShare": 0.9546,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "alcohol",
+        "level": 99.9883,
+        "weekOnWeekPct": -0.0048,
+        "fourWeekPct": -0.0106,
+        "matched": 1857,
+        "matchedShare": 0.9957,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "baby",
+        "level": 100.6495,
+        "weekOnWeekPct": 0,
+        "fourWeekPct": 0.3239,
+        "matched": 1061,
+        "matchedShare": 0.9962,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "bread-cereals",
+        "level": 100.7898,
+        "weekOnWeekPct": 0.0259,
+        "fourWeekPct": 0.1591,
+        "matched": 2585,
+        "matchedShare": 0.9923,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "dairy-eggs",
+        "level": 100.3274,
+        "weekOnWeekPct": 0.1298,
+        "fourWeekPct": 0.217,
+        "matched": 1040,
+        "matchedShare": 0.9981,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "fish",
+        "level": 101.0314,
+        "weekOnWeekPct": -0.0686,
+        "fourWeekPct": -0.1738,
+        "matched": 436,
+        "matchedShare": 0.9798,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "food-other",
+        "level": 100.5487,
+        "weekOnWeekPct": -0.0227,
+        "fourWeekPct": 0.1414,
+        "matched": 5368,
+        "matchedShare": 0.9889,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "fruit",
+        "level": 100.3512,
+        "weekOnWeekPct": -0.0374,
+        "fourWeekPct": 0.005,
+        "matched": 619,
+        "matchedShare": 0.992,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "household",
+        "level": 100.693,
+        "weekOnWeekPct": 0,
+        "fourWeekPct": 0.0922,
+        "matched": 1192,
+        "matchedShare": 0.9917,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "meat",
+        "level": 100.8209,
+        "weekOnWeekPct": 0.1193,
+        "fourWeekPct": 0.0989,
+        "matched": 976,
+        "matchedShare": 0.9849,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "oils-fats",
+        "level": 103.2267,
+        "weekOnWeekPct": 0,
+        "fourWeekPct": 0.0805,
+        "matched": 75,
+        "matchedShare": 1,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "other",
+        "level": 98.9906,
+        "weekOnWeekPct": -0.0747,
+        "fourWeekPct": -0.4359,
+        "matched": 802,
+        "matchedShare": 0.9336,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "personal-care",
+        "level": 100.6095,
+        "weekOnWeekPct": 0.0616,
+        "fourWeekPct": 0.194,
+        "matched": 3752,
+        "matchedShare": 0.9333,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "pet",
+        "level": 100.355,
+        "weekOnWeekPct": 0.0108,
+        "fourWeekPct": 0.0174,
+        "matched": 599,
+        "matchedShare": 0.9884,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "soft-drinks",
+        "level": 100.9069,
+        "weekOnWeekPct": 0.0854,
+        "fourWeekPct": 0.1717,
+        "matched": 1694,
+        "matchedShare": 0.9959,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "sugar-confectionery",
+        "level": 100.7539,
+        "weekOnWeekPct": 0,
+        "fourWeekPct": 0.2425,
+        "matched": 1515,
+        "matchedShare": 0.9889,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_class",
+        "retailer": "tesco",
+        "class": "vegetables",
+        "level": 100.7746,
+        "weekOnWeekPct": 0.0223,
+        "fourWeekPct": 0.0846,
+        "matched": 514,
+        "matchedShare": 0.9866,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_subtotal",
+        "retailer": "aldi",
+        "class": "food-soft-drinks",
+        "level": 97.0098,
+        "weekOnWeekPct": -0.3717,
+        "fourWeekPct": -1.111,
+        "matched": 3123,
+        "matchedShare": 0.9753,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_subtotal",
+        "retailer": "asda",
+        "class": "food-soft-drinks",
+        "level": 100.4533,
+        "weekOnWeekPct": 0.0882,
+        "fourWeekPct": 0.4145,
+        "matched": 11326,
+        "matchedShare": 0.9931,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_subtotal",
+        "retailer": "sainsburys",
+        "class": "food-soft-drinks",
+        "level": 101.0451,
+        "weekOnWeekPct": 0.2049,
+        "fourWeekPct": 0.7031,
+        "matched": 14882,
+        "matchedShare": 0.974,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "retailer_subtotal",
+        "retailer": "tesco",
+        "class": "food-soft-drinks",
+        "level": 100.6826,
+        "weekOnWeekPct": 0.0202,
+        "fourWeekPct": 0.1438,
+        "matched": 14822,
+        "matchedShare": 0.9905,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
+      },
+      {
+        "vintage": "2026-W51",
+        "publishedAt": "2026-12-21T09:31:51Z",
+        "revision": 1,
+        "recordType": "subtotal",
+        "retailer": "",
+        "class": "food-soft-drinks",
+        "level": 99.7843,
+        "weekOnWeekPct": -0.0148,
+        "fourWeekPct": 0.0352,
+        "matched": 44153,
+        "matchedShare": 0.9845,
+        "status": "ok",
+        "entered": null,
+        "left": null,
+        "relinked": null,
+        "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-21T05:28:24+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-21T15:01:22+00:00",
     "supermarketIndex": {
-      "vintage": "2026-W50",
-      "publishedAt": "2026-12-14T17:36:07Z",
+      "vintage": "2026-W51",
+      "publishedAt": "2026-12-21T09:31:51Z",
       "revision": 1,
       "recordType": "headline",
       "retailer": "",
       "class": "",
-      "level": 99.3548,
-      "weekOnWeekPct": 0.0081,
-      "fourWeekPct": -0.2102,
-      "matched": 75188,
-      "matchedShare": 0.9858,
+      "level": 99.2793,
+      "weekOnWeekPct": -0.0759,
+      "fourWeekPct": -0.2764,
+      "matched": 74786,
+      "matchedShare": 0.9829,
       "status": "ok",
-      "entered": 896,
-      "left": 1082,
+      "entered": 854,
+      "left": 1298,
       "relinked": 0,
-      "missingPackSize": 20
+      "missingPackSize": 21
     }
   },
   "news": [
     {
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-21T04:56:57+00:00"
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-21T14:53:39+00:00"
     },
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-21T03:20:39+00:00"
+      "title": "Regulations: timber and FLEGT licences",
+      "url": "https://www.gov.uk/guidance/regulations-timber-and-flegt-licences",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T14:38:56Z"
     },
     {
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-21T02:48:47+00:00"
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-21T14:30:59+00:00"
     },
     {
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-21T02:10:32+00:00"
+      "publishedAt": "2026-12-21T14:29:03+00:00"
+    },
+    {
+      "title": "Statutory guidance: Conservation covenant agreements: designated responsible bodies",
+      "url": "https://www.gov.uk/government/publications/conservation-covenant-agreements-designated-responsible-bodies",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T14:10:20Z"
+    },
+    {
+      "title": "Research: Bluetongue: epidemiology reports",
+      "url": "https://www.gov.uk/government/publications/bluetongue-epidemiology-reports",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T14:09:10Z"
+    },
+    {
+      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T13:54:44Z"
+    },
+    {
+      "title": "Four Seasons singer Frankie Valli dies aged 92 ",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-21T13:26:08+00:00"
+    },
+    {
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-21T13:08:30+00:00"
+    },
+    {
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-21T13:01:36+00:00"
+    },
+    {
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-21T12:47:35+00:00"
     },
     {
       "title": "US braces for storm that could bring Christmas travel disruption",
       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-21T02:09:25+00:00"
+      "publishedAt": "2026-12-21T12:46:25+00:00"
     },
     {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-21T00:43:14+00:00"
-    },
-    {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-21T00:28:22+00:00"
+      "publishedAt": "2026-12-21T12:31:25+00:00"
     },
     {
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-21T00:27:51+00:00"
+      "title": "Transparency data: Defra: workforce management information November 2026",
+      "url": "https://www.gov.uk/government/publications/defra-workforce-management-information-november-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T12:19:11Z"
     },
     {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-21T00:12:22+00:00"
+      "publishedAt": "2026-12-21T12:15:31+00:00"
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title": "Decision: Fisheries: consultations between the UK and the EU for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T12:00:02Z"
+    },
+    {
+      "title": "Guidance: Avian influenza (bird flu) and Newcastle disease compartment scheme: approved flock farms and hatcheries",
+      "url": "https://www.gov.uk/government/publications/avian-influenza-bird-flu-and-newcastle-disease-compartment-scheme-approved-flock-farms-and-hatcheries",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:38:44Z"
+    },
+    {
+      "title": "Guidance: Local nature recovery strategies: areas and responsible authorities",
+      "url": "https://www.gov.uk/government/publications/local-nature-recovery-strategies-areas-and-responsible-authorities",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:35:37Z"
+    },
+    {
+      "title": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
+      "url": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:35:07Z"
+    },
+    {
+      "title": "People across England can help shape how local waterways are protected",
+      "url": "https://www.gov.uk/government/news/people-across-england-can-help-shape-how-local-waterways-are-protected",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:26:33Z"
+    },
+    {
+      "title": "Check a laboratory ozone-depleting substances (LabODS) number",
+      "url": "https://www.gov.uk/guidance/check-a-laboratory-ozone-depleting-substances-number",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:17:33Z"
+    },
+    {
+      "title": "Register to use ozone-depleting substances for laboratory or analytical purposes",
+      "url": "https://www.gov.uk/guidance/register-to-use-ozone-depleting-substances-for-laboratory-or-analytical-purposes",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:16:43Z"
+    },
+    {
+      "title": "UK secures £1.1 billion in fishing quota deals for 2027",
+      "url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T10:53:43Z"
+    },
+    {
+      "title": "South East Water shareholders exploring possible sale",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-21T10:50:14+00:00"
+    },
+    {
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-21T10:43:28+00:00"
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-20T22:19:15+00:00"
+      "publishedAt": "2026-12-21T09:41:29+00:00"
     },
     {
       "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-20T21:06:14+00:00"
+      "publishedAt": "2026-12-21T09:28:34+00:00"
     },
     {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-20T20:05:13+00:00"
-    },
-    {
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-20T18:20:30+00:00"
+      "publishedAt": "2026-12-21T07:25:04+00:00"
     },
     {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-20T17:12:28+00:00"
+      "publishedAt": "2026-12-21T06:24:40+00:00"
     },
     {
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-20T16:23:27+00:00"
-    },
-    {
-      "title": "Jordan executes three men over deadly church shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-20T11:32:25+00:00"
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-20T09:37:08+00:00"
-    },
-    {
-      "title": "BBQ was used to heat home, fire service says",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-20T07:40:58+00:00"
-    },
-    {
-      "title": "The food banks relieving Christmas anxiety",
-      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-20T06:47:12+00:00"
-    },
-    {
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-20T00:49:44+00:00"
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-20T00:40:33+00:00"
-    },
-    {
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-20T00:16:54+00:00"
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T23:05:29+00:00"
-    },
-    {
-      "title": "UK secures £1.2 billion in fishing quota deals for 2027",
-      "url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-19T12:43:59Z"
-    },
-    {
-      "title": "Huge boost for rural England with first Rural Strategy in 22 years",
-      "url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-19T12:31:13Z"
-    },
-    {
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-19T09:01:46+00:00"
-    },
-    {
-      "title": "Is it still affordable to study in Bristol?",
-      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-19T07:20:07+00:00"
-    },
-    {
-      "title": "Flat owners complain about 'unfair' service charges",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-19T07:12:39+00:00"
-    },
-    {
-      "title": "What's your total Christmas present spend?",
-      "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-19T06:39:30+00:00"
-    },
-    {
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-19T01:13:58+00:00"
+      "publishedAt": "2026-12-21T06:10:07+00:00"
     }
   ],
   "supplyNews": [
     {
-      "title": "UK secures £1.2 billion in fishing quota deals for 2027",
+      "title": "Regulations: timber and FLEGT licences",
+      "url": "https://www.gov.uk/guidance/regulations-timber-and-flegt-licences",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T14:38:56Z"
+    },
+    {
+      "title": "Statutory guidance: Conservation covenant agreements: designated responsible bodies",
+      "url": "https://www.gov.uk/government/publications/conservation-covenant-agreements-designated-responsible-bodies",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T14:10:20Z"
+    },
+    {
+      "title": "Research: Bluetongue: epidemiology reports",
+      "url": "https://www.gov.uk/government/publications/bluetongue-epidemiology-reports",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T14:09:10Z"
+    },
+    {
+      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T13:54:44Z"
+    },
+    {
+      "title": "Transparency data: Defra: workforce management information November 2026",
+      "url": "https://www.gov.uk/government/publications/defra-workforce-management-information-november-2026",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T12:19:11Z"
+    },
+    {
+      "title": "Decision: Fisheries: consultations between the UK and the EU for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T12:00:02Z"
+    },
+    {
+      "title": "Guidance: Avian influenza (bird flu) and Newcastle disease compartment scheme: approved flock farms and hatcheries",
+      "url": "https://www.gov.uk/government/publications/avian-influenza-bird-flu-and-newcastle-disease-compartment-scheme-approved-flock-farms-and-hatcheries",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:38:44Z"
+    },
+    {
+      "title": "Guidance: Local nature recovery strategies: areas and responsible authorities",
+      "url": "https://www.gov.uk/government/publications/local-nature-recovery-strategies-areas-and-responsible-authorities",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:35:37Z"
+    },
+    {
+      "title": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
+      "url": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:35:07Z"
+    },
+    {
+      "title": "People across England can help shape how local waterways are protected",
+      "url": "https://www.gov.uk/government/news/people-across-england-can-help-shape-how-local-waterways-are-protected",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:26:33Z"
+    },
+    {
+      "title": "Check a laboratory ozone-depleting substances (LabODS) number",
+      "url": "https://www.gov.uk/guidance/check-a-laboratory-ozone-depleting-substances-number",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:17:33Z"
+    },
+    {
+      "title": "Register to use ozone-depleting substances for laboratory or analytical purposes",
+      "url": "https://www.gov.uk/guidance/register-to-use-ozone-depleting-substances-for-laboratory-or-analytical-purposes",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-21T11:16:43Z"
+    },
+    {
+      "title": "UK secures £1.1 billion in fishing quota deals for 2027",
       "url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
       "source": "DEFRA",
-      "publishedAt": "2026-12-19T12:43:59Z"
+      "publishedAt": "2026-12-21T10:53:43Z"
     },
     {
       "title": "Huge boost for rural England with first Rural Strategy in 22 years",
@@ -204402,12 +206186,6 @@
       "publishedAt": "2026-12-18T16:15:39Z"
     },
     {
-      "title": "Decision: Fisheries: consultations between the UK and the EU for 2027",
-      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T15:17:00Z"
-    },
-    {
       "title": "Research: Wastewater treatment in England: data for 2024",
       "url": "https://www.gov.uk/government/publications/wastewater-treatment-in-england-data-for-2024",
       "source": "DEFRA",
@@ -204424,72 +206202,6 @@
       "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-assessments",
       "source": "DEFRA",
       "publishedAt": "2026-12-18T14:54:13Z"
-    },
-    {
-      "title": "Research: Environmental Indicator Framework: recent updates",
-      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-recent-updates",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:45:20Z"
-    },
-    {
-      "title": "Research: Environmental Indicator Framework Theme J (Resource Use and Waste)",
-      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-j-resource-use-and-waste",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:44:46Z"
-    },
-    {
-      "title": "Research: Data for Theme J: Resource Use and Waste",
-      "url": "https://www.gov.uk/government/publications/data-for-theme-j-resource-use-and-waste",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:44:34Z"
-    },
-    {
-      "title": "Research: Environmental Indicator Framework Theme H (Biosecurity, Chemical and Noise)",
-      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-h-biosecurity-chemical-and-noise",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:43:34Z"
-    },
-    {
-      "title": "Research: Data for Theme H: Biosecurity, Chemical and Noise",
-      "url": "https://www.gov.uk/government/publications/data-for-theme-h-biosecurity-chemical-noise",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:42:56Z"
-    },
-    {
-      "title": "Research: Environmental Indicator Framework Theme D (Wildlife)",
-      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-d-wildlife",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:42:06Z"
-    },
-    {
-      "title": "Research: Data for Theme D: Wildlife",
-      "url": "https://www.gov.uk/government/publications/data-for-theme-d-wildlife",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:41:56Z"
-    },
-    {
-      "title": "Research: Environmental Indicator Framework Theme B (Water)",
-      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-b-water",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:34:55Z"
-    },
-    {
-      "title": "Research: Data for Theme B: Water",
-      "url": "https://www.gov.uk/government/publications/data-for-theme-b-water",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:34:06Z"
-    },
-    {
-      "title": "Research: Environmental Indicator Framework Theme A (Air)",
-      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-a-air",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:23:31Z"
-    },
-    {
-      "title": "Research: Data for Theme A: Air",
-      "url": "https://www.gov.uk/government/publications/data-for-theme-a-air",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-18T14:22:01Z"
     }
   ],
   "foodInflationHistory": [
