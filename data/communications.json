@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T04:12:35Z",
+  "generatedAt": "2026-12-22T11:36:41Z",
   "collectionIntervalMinutes": 5,
   "displayRefreshSeconds": 60,
   "staleAfterMinutes": 120,
@@ -9,7 +9,7 @@
     "currentIssueProviders": 0,
     "unconfirmedReportProviders": 0,
     "staleIssueProviders": 1,
-    "staleOrUnknownProviders": 13
+    "staleOrUnknownProviders": 2
   },
   "sources": [
     {
@@ -21,8 +21,8 @@
       "scope": "UK mobile networks",
       "format": "json",
       "status": "OK",
-      "checkedAt": "2026-12-22T04:12:30Z",
-      "sourceUpdatedAt": "2026-12-22T04:10:22.142Z",
+      "checkedAt": "2026-12-22T11:36:39Z",
+      "sourceUpdatedAt": "2026-12-22T11:35:22.017Z",
       "providerSignals": [
         {
           "provider": "EE",
@@ -32,7 +32,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -43,7 +43,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -54,7 +54,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -65,7 +65,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -76,7 +76,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "provider_status",
-          "sourceUpdatedAt": "2026-12-22T04:10:22.142Z",
+          "sourceUpdatedAt": "2026-12-22T11:35:22.017Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -87,7 +87,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "statuspage",
-          "sourceUpdatedAt": "2026-12-22T03:55:28.695Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.662Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -98,7 +98,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T03:55:28.711Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.662Z",
           "evidenceClass": "provider_status_and_community_reports"
         }
       ],
@@ -113,8 +113,8 @@
       "scope": "UK fixed broadband providers",
       "format": "json",
       "status": "OK",
-      "checkedAt": "2026-12-22T04:12:30Z",
-      "sourceUpdatedAt": "2026-12-22T04:10:22.142Z",
+      "checkedAt": "2026-12-22T11:36:40Z",
+      "sourceUpdatedAt": "2026-12-22T11:35:22.017Z",
       "providerSignals": [
         {
           "provider": "Virgin Media",
@@ -124,7 +124,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -135,7 +135,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -146,7 +146,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -157,7 +157,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -168,7 +168,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -179,7 +179,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -190,7 +190,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:40.138Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.467Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -201,7 +201,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:40.568Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.665Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -212,7 +212,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:40.580Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.743Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -223,7 +223,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:41.024Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.747Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -234,7 +234,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:41.073Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.787Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -245,7 +245,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2026-12-22T01:15:41.246Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.924Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -256,7 +256,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "statuspage",
-          "sourceUpdatedAt": "2026-12-22T01:15:41.411Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.931Z",
           "evidenceClass": "provider_status_and_community_reports"
         }
       ],
@@ -271,8 +271,8 @@
       "scope": "UK-wide carrier indicators",
       "format": "html",
       "status": "OK",
-      "checkedAt": "2026-12-22T04:12:30Z",
-      "sourceUpdatedAt": "2026-12-21 20:12:34",
+      "checkedAt": "2026-12-22T11:36:40Z",
+      "sourceUpdatedAt": "2026-12-22 03:36:40",
       "providerSignals": [
         {
           "provider": "EE",
@@ -282,7 +282,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
           "evidenceClass": "independent_traffic_and_reports"
         },
         {
@@ -293,7 +293,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
           "evidenceClass": "independent_traffic_and_reports"
         },
         {
@@ -304,7 +304,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
           "evidenceClass": "independent_traffic_and_reports"
         },
         {
@@ -315,7 +315,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
           "evidenceClass": "independent_traffic_and_reports"
         }
       ],
@@ -330,7 +330,7 @@
       "scope": "UK-wide fixed broadband infrastructure reports",
       "format": "html",
       "status": "OK",
-      "checkedAt": "2026-12-22T04:12:34Z",
+      "checkedAt": "2026-12-22T11:36:41Z",
       "sourceUpdatedAt": null,
       "providerSignals": [
         {
@@ -366,8 +366,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T03:55:28.711Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.662Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -376,10 +376,10 @@
     },
     {
       "provider": "BT Broadband",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -391,11 +391,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -416,8 +416,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T04:10:22.142Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:35:22.017Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "provider_status",
           "stale": false
@@ -426,10 +426,10 @@
     },
     {
       "provider": "Community Fibre",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -441,11 +441,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:41.024Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.747Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -454,7 +454,7 @@
       "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 1,
+      "noIssueSignals": 2,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -466,8 +466,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -481,11 +481,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         },
         {
           "sourceId": "updownsignal-mobile",
@@ -496,8 +496,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -506,10 +506,10 @@
     },
     {
       "provider": "Hyperoptic",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -521,20 +521,20 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:40.580Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.743Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
     {
       "provider": "KCOM",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -546,20 +546,20 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:41.246Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.924Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
     {
       "provider": "NOW Broadband",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -571,11 +571,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:40.568Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.665Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -596,8 +596,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -611,8 +611,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -637,7 +637,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "sourceUpdatedAt": null,
-          "checkedAt": "2026-12-22T04:12:34Z",
+          "checkedAt": "2026-12-22T11:36:41Z",
           "evidenceClass": "community_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -646,10 +646,10 @@
     },
     {
       "provider": "Plusnet",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -661,20 +661,20 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
     {
       "provider": "Sky Broadband",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -686,20 +686,20 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
     {
       "provider": "Starlink",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -711,11 +711,11 @@
           "summary": "All systems operational",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:41.411Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.931Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "statuspage",
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -736,8 +736,8 @@
           "summary": "All Systems Operational",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T03:55:28.695Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.662Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "statuspage",
           "stale": false
@@ -746,10 +746,10 @@
     },
     {
       "provider": "TalkTalk",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -761,11 +761,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -786,8 +786,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -801,8 +801,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -811,10 +811,10 @@
     },
     {
       "provider": "Virgin Media",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -826,11 +826,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:39.824Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.263Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -839,7 +839,7 @@
       "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 1,
+      "noIssueSignals": 2,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -851,8 +851,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T03:55:28.520Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T11:05:29.385Z",
+          "checkedAt": "2026-12-22T11:36:39Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -866,11 +866,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:40.138Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.467Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         },
         {
           "sourceId": "updownsignal-mobile",
@@ -881,8 +881,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-21 20:12:34",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22 03:36:40",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -891,10 +891,10 @@
     },
     {
       "provider": "Zen Internet",
-      "status": "STALE_OR_UNKNOWN",
+      "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 0,
+      "noIssueSignals": 1,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -906,11 +906,11 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2026-12-22T01:15:41.073Z",
-          "checkedAt": "2026-12-22T04:12:30Z",
+          "sourceUpdatedAt": "2026-12-22T10:05:49.787Z",
+          "checkedAt": "2026-12-22T11:36:40Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
-          "stale": true
+          "stale": false
         }
       ]
     }
