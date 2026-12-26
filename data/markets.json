@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:48:30+00:00",
-  "generatedAt": "2026-12-25T22:48:30+00:00",
+  "updatedAt": "2026-12-26T05:45:29+00:00",
+  "generatedAt": "2026-12-26T05:45:29+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:25+00:00"
+      "checkedAt": "2026-12-26T05:45:25+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:25+00:00"
+      "checkedAt": "2026-12-26T05:45:25+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:25+00:00"
+      "checkedAt": "2026-12-26T05:45:25+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:25+00:00"
+      "checkedAt": "2026-12-26T05:45:25+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:25+00:00"
+      "checkedAt": "2026-12-26T05:45:25+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:25+00:00"
+      "checkedAt": "2026-12-26T05:45:25+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:26+00:00"
+      "checkedAt": "2026-12-26T05:45:26+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:26+00:00"
+      "checkedAt": "2026-12-26T05:45:26+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:26+00:00"
+      "checkedAt": "2026-12-26T05:45:26+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:26+00:00"
+      "checkedAt": "2026-12-26T05:45:26+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-25T22:48:28+00:00",
+      "checkedAt": "2026-12-26T05:45:28+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:28+00:00",
+      "checkedAt": "2026-12-26T05:45:28+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:29+00:00",
+      "checkedAt": "2026-12-26T05:45:29+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:29+00:00",
+      "checkedAt": "2026-12-26T05:45:29+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:29+00:00",
+      "checkedAt": "2026-12-26T05:45:29+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,12 +88,12 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-25T22:48:28+00:00",
+      "checkedAt": "2026-12-26T05:45:27+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2796,
       "eligibleSeries": 14,
       "convertedSeries": 14,
-      "convertedObservations": 18529,
+      "convertedObservations": 18530,
       "note": "USD-denominated commodities, Bitcoin and US shares receive GBP display values. Historical conversion uses the most recent GBP/USD daily close on or before each observation date; native USD source values are preserved. Index points and FX quotes remain in their natural units."
     }
   },
@@ -46436,10 +46436,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 49824.74,
-      "changePct": -1.2,
+      "price": 48970.06,
+      "changePct": -3.62,
       "currency": "USD",
-      "observedAt": "2026-12-25T22:48:23+00:00",
+      "observedAt": "2026-12-26T05:45:20+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53900,6 +53900,10 @@
         {
           "date": "2026-12-25",
           "value": 49824.738281
+        },
+        {
+          "date": "2026-12-26",
+          "value": 48970.058594
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61366,12 +61370,16 @@
         {
           "date": "2026-12-25",
           "value": 38936.52768
+        },
+        {
+          "date": "2026-12-26",
+          "value": 38268.621326
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.93,
-      "gbpPrice": 38937.746171
+      "gbpChangePct": -1.715,
+      "gbpPrice": 38269.818693
     }
   },
   "fx": {
@@ -187679,7 +187687,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-25T22:48:28+00:00",
+    "updatedAt": "2026-12-26T05:45:28+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -206318,7 +206326,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-25T22:48:29+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-26T05:45:29+00:00",
     "supermarketIndex": {
       "vintage": "2026-W51",
       "publishedAt": "2026-12-21T09:31:51Z",
@@ -206340,10 +206348,28 @@
   },
   "news": [
     {
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-25T22:23:34+00:00"
+      "publishedAt": "2026-12-26T04:59:12+00:00"
+    },
+    {
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-26T03:50:18+00:00"
+    },
+    {
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-26T02:46:24+00:00"
+    },
+    {
+      "title": "Millions of people set to benefit from new National River Walks",
+      "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-26T00:01:04Z"
     },
     {
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -206436,12 +206462,6 @@
       "publishedAt": "2026-12-24T19:53:56+00:00"
     },
     {
-      "title": "Why talk of US military action against Cuba is growing",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-24T19:30:36+00:00"
-    },
-    {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -206506,21 +206526,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-24T14:22:48+00:00"
-    },
-    {
-      "title": "Giant airship company goes into administration",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-24T13:34:28+00:00"
-    },
-    {
-      "title": "Join the list of authorised distance plant sellers",
-      "url": "https://www.gov.uk/guidance/join-the-list-of-authorised-distance-plant-sellers",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-24T10:49:16Z"
     }
   ],
   "supplyNews": [
+    {
+      "title": "Millions of people set to benefit from new National River Walks",
+      "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-26T00:01:04Z"
+    },
     {
       "title": "Transparency data: Bovine TB: compensation value tables",
       "url": "https://www.gov.uk/government/publications/bovine-tb-historical-compensation-value-tables",
@@ -206634,12 +206648,6 @@
       "url": "https://www.gov.uk/government/statistics/announcements/farm-rents-202526-england",
       "source": "DEFRA",
       "publishedAt": "2026-12-22T15:47:51Z"
-    },
-    {
-      "title": "Research: African swine fever in pigs and wild boars in Europe",
-      "url": "https://www.gov.uk/government/publications/african-swine-fever-in-pigs-and-boars-in-europe",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-22T14:59:21Z"
     }
   ],
   "foodInflationHistory": [
