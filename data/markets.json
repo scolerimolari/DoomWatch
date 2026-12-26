@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T05:45:29+00:00",
-  "generatedAt": "2026-12-26T05:45:29+00:00",
+  "updatedAt": "2026-12-26T12:54:32+00:00",
+  "generatedAt": "2026-12-26T12:54:32+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:25+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:25+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:25+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:25+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:25+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:25+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:26+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:26+00:00"
+      "checkedAt": "2026-12-26T12:54:28+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:26+00:00"
+      "checkedAt": "2026-12-26T12:54:29+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:26+00:00"
+      "checkedAt": "2026-12-26T12:54:29+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-26T05:45:28+00:00",
+      "checkedAt": "2026-12-26T12:54:30+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:28+00:00",
+      "checkedAt": "2026-12-26T12:54:30+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:29+00:00",
+      "checkedAt": "2026-12-26T12:54:30+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:29+00:00",
+      "checkedAt": "2026-12-26T12:54:30+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:29+00:00",
+      "checkedAt": "2026-12-26T12:54:31+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,7 +88,7 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-26T05:45:27+00:00",
+      "checkedAt": "2026-12-26T12:54:30+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2796,
       "eligibleSeries": 14,
@@ -46436,10 +46436,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 48970.06,
-      "changePct": -3.62,
+      "price": 49220.75,
+      "changePct": -3.127,
       "currency": "USD",
-      "observedAt": "2026-12-26T05:45:20+00:00",
+      "observedAt": "2026-12-26T12:54:24+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53899,11 +53899,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 49824.738281
+          "value": 49856.128906
         },
         {
           "date": "2026-12-26",
-          "value": 48970.058594
+          "value": 49220.75
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61369,17 +61369,17 @@
         },
         {
           "date": "2026-12-25",
-          "value": 38936.52768
+          "value": 38961.058506
         },
         {
           "date": "2026-12-26",
-          "value": 38268.621326
+          "value": 38464.529086
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.715,
-      "gbpPrice": 38269.818693
+      "gbpChangePct": -1.274,
+      "gbpPrice": 38465.731479
     }
   },
   "fx": {
@@ -187687,7 +187687,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-26T05:45:28+00:00",
+    "updatedAt": "2026-12-26T12:54:30+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -206326,7 +206326,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-26T05:45:29+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-26T12:54:31+00:00",
     "supermarketIndex": {
       "vintage": "2026-W51",
       "publishedAt": "2026-12-21T09:31:51Z",
@@ -206348,10 +206348,46 @@
   },
   "news": [
     {
-      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-26T12:10:29+00:00"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-26T09:50:53+00:00"
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-26T04:59:12+00:00"
+      "publishedAt": "2026-12-26T09:35:19+00:00"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-26T08:34:20+00:00"
+    },
+    {
+      "title": "Are influencers changing the way we see car boot sales?",
+      "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-26T07:11:56+00:00"
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-26T07:05:51+00:00"
+    },
+    {
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-26T05:10:00+00:00"
     },
     {
       "title": "Rescuers search for survivors after deadly Ecuador landslides",
@@ -206378,10 +206414,22 @@
       "publishedAt": "2026-12-25T21:15:05+00:00"
     },
     {
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-25T21:01:04+00:00"
+    },
+    {
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-25T19:26:38+00:00"
+    },
+    {
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-25T17:42:42+00:00"
     },
     {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -206432,12 +206480,6 @@
       "publishedAt": "2026-12-25T00:02:53+00:00"
     },
     {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-24T23:45:25+00:00"
-    },
-    {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -206474,12 +206516,6 @@
       "publishedAt": "2026-12-24T17:33:06+00:00"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-24T16:58:08+00:00"
-    },
-    {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -206490,42 +206526,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-24T15:44:29+00:00"
-    },
-    {
-      "title": "Transparency data: Bovine TB: compensation value tables",
-      "url": "https://www.gov.uk/government/publications/bovine-tb-historical-compensation-value-tables",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-24T15:31:24Z"
-    },
-    {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-24T15:31:12+00:00"
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-24T15:28:06+00:00"
-    },
-    {
-      "title": "Guidance: Businesses approved to export to the EU",
-      "url": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-24T14:41:33Z"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-24T14:22:48+00:00"
     }
   ],
   "supplyNews": [
