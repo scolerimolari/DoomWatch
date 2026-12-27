@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:37:18+00:00",
-  "generatedAt": "2026-12-27T05:37:18+00:00",
+  "updatedAt": "2026-12-27T13:06:03+00:00",
+  "generatedAt": "2026-12-27T13:06:03+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:13+00:00"
+      "checkedAt": "2026-12-27T13:05:58+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:58+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:58+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:14+00:00"
+      "checkedAt": "2026-12-27T13:05:59+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-27T05:37:16+00:00",
+      "checkedAt": "2026-12-27T13:06:01+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:16+00:00",
+      "checkedAt": "2026-12-27T13:06:01+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:17+00:00",
+      "checkedAt": "2026-12-27T13:06:02+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:17+00:00",
+      "checkedAt": "2026-12-27T13:06:02+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:18+00:00",
+      "checkedAt": "2026-12-27T13:06:03+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,7 +88,7 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-27T05:37:16+00:00",
+      "checkedAt": "2026-12-27T13:06:01+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2796,
       "eligibleSeries": 14,
@@ -100,8 +100,8 @@
   "commodities": {
     "gold": {
       "symbol": "GC=F",
-      "price": 3646.7,
-      "changePct": 101.609,
+      "price": 3651.5,
+      "changePct": 101.874,
       "currency": "USD",
       "observedAt": "2026-12-24T18:44:57+00:00",
       "history": [
@@ -5243,7 +5243,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3646.699951
+          "value": 3651.5
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -10389,18 +10389,18 @@
         },
         {
           "date": "2026-12-24",
-          "value": 2860.107473
+          "value": 2863.872153
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 1.152,
-      "gbpPrice": 2849.874961
+      "gbpChangePct": 1.285,
+      "gbpPrice": 2853.626133
     },
     "silver": {
       "symbol": "SI=F",
-      "price": 42.753,
-      "changePct": 86.052,
+      "price": 42.81,
+      "changePct": 86.301,
       "currency": "USD",
       "observedAt": "2026-12-24T18:44:59+00:00",
       "history": [
@@ -15538,7 +15538,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 42.752998
+          "value": 42.810001
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -20680,13 +20680,13 @@
         },
         {
           "date": "2026-12-24",
-          "value": 33.531185
+          "value": 33.575892
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 3.5,
-      "gbpPrice": 33.411222
+      "gbpChangePct": 3.638,
+      "gbpPrice": 33.455767
     },
     "brent": {
       "symbol": "BZ=F",
@@ -46436,10 +46436,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 49223.56,
-      "changePct": -2.798,
+      "price": 49764.98,
+      "changePct": -1.729,
       "currency": "USD",
-      "observedAt": "2026-12-27T05:37:08+00:00",
+      "observedAt": "2026-12-27T13:05:55+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53903,11 +53903,11 @@
         },
         {
           "date": "2026-12-26",
-          "value": 49163.78125
+          "value": 49297.644531
         },
         {
           "date": "2026-12-27",
-          "value": 49223.558594
+          "value": 49764.980469
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61377,17 +61377,17 @@
         },
         {
           "date": "2026-12-26",
-          "value": 38420.009729
+          "value": 38524.619839
         },
         {
           "date": "2026-12-27",
-          "value": 38466.723918
+          "value": 38889.828756
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.122,
-      "gbpPrice": 38467.927477
+      "gbpChangePct": 0.948,
+      "gbpPrice": 38891.044076
     }
   },
   "fx": {
@@ -187703,7 +187703,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-27T05:37:16+00:00",
+    "updatedAt": "2026-12-27T13:06:01+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -206342,7 +206342,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-27T05:37:18+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-27T13:06:03+00:00",
     "supermarketIndex": {
       "vintage": "2026-W51",
       "publishedAt": "2026-12-21T09:31:51Z",
@@ -206364,22 +206364,52 @@
   },
   "news": [
     {
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-27T05:20:03+00:00"
-    },
-    {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-27T05:17:18+00:00"
+      "publishedAt": "2026-12-27T12:53:59+00:00"
     },
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T12:01:12+00:00"
+    },
+    {
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T09:18:03+00:00"
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-27T00:40:13+00:00"
+      "publishedAt": "2026-12-27T09:13:58+00:00"
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T08:33:11+00:00"
+    },
+    {
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T07:26:19+00:00"
+    },
+    {
+      "title": "The woman who went from bankruptcy to helping others with money woes",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-27T07:22:19+00:00"
+    },
+    {
+      "title": "The parkour coach helping children find their courage",
+      "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-27T07:20:53+00:00"
     },
     {
       "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
@@ -206398,12 +206428,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-26T23:05:52+00:00"
-    },
-    {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause ",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-26T23:03:13+00:00"
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -206518,30 +206542,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-26T00:02:20+00:00"
-    },
-    {
-      "title": "Millions of people set to benefit from new National River Walks",
-      "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-26T00:01:04Z"
-    },
-    {
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-25T21:01:04+00:00"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-25T19:26:38+00:00"
-    },
-    {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-25T17:42:42+00:00"
     }
   ],
   "supplyNews": [
