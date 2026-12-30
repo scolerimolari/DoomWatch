@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T23:30:32+00:00",
-  "generatedAt": "2026-12-29T23:30:32+00:00",
+  "updatedAt": "2026-12-30T06:11:02+00:00",
+  "generatedAt": "2026-12-30T06:11:02+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:24+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:24+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:24+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:25+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:25+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:25+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:25+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:25+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:26+00:00"
+      "checkedAt": "2026-12-30T06:10:57+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:26+00:00"
+      "checkedAt": "2026-12-30T06:10:58+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-29T23:30:28+00:00",
+      "checkedAt": "2026-12-30T06:10:59+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:29+00:00",
+      "checkedAt": "2026-12-30T06:11:00+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:31+00:00",
+      "checkedAt": "2026-12-30T06:11:01+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:31+00:00",
+      "checkedAt": "2026-12-30T06:11:01+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:31+00:00",
+      "checkedAt": "2026-12-30T06:11:02+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,22 +88,22 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-29T23:30:28+00:00",
+      "checkedAt": "2026-12-30T06:10:59+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
-      "latestRate": 1.2732,
+      "latestRate": 1.2729,
       "eligibleSeries": 14,
       "convertedSeries": 14,
-      "convertedObservations": 18559,
+      "convertedObservations": 18563,
       "note": "USD-denominated commodities, Bitcoin and US shares receive GBP display values. Historical conversion uses the most recent GBP/USD daily close on or before each observation date; native USD source values are preserved. Index points and FX quotes remain in their natural units."
     }
   },
   "commodities": {
     "gold": {
       "symbol": "GC=F",
-      "price": 3556.2,
-      "changePct": 96.932,
+      "price": 3574.7,
+      "changePct": 97.051,
       "currency": "USD",
-      "observedAt": "2026-12-29T23:20:05+00:00",
+      "observedAt": "2026-12-30T06:00:56+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -5251,7 +5251,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 3556.199951
+          "value": 3564.199951
+        },
+        {
+          "date": "2026-12-30",
+          "value": 3574.699951
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -10405,20 +10409,24 @@
         },
         {
           "date": "2026-12-29",
-          "value": 2793.181087
+          "value": 2789.342828
+        },
+        {
+          "date": "2026-12-30",
+          "value": 2808.320516
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": -0.881,
-      "gbpPrice": 2793.119698
+      "gbpChangePct": 0.68,
+      "gbpPrice": 2808.311729
     },
     "silver": {
       "symbol": "SI=F",
-      "price": 41.315,
-      "changePct": 80.825,
+      "price": 41.73,
+      "changePct": 81.214,
       "currency": "USD",
-      "observedAt": "2026-12-29T23:19:18+00:00",
+      "observedAt": "2026-12-30T06:00:54+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -15562,7 +15570,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 41.314999
+          "value": 41.132999
+        },
+        {
+          "date": "2026-12-30",
+          "value": 41.73
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -20712,20 +20724,24 @@
         },
         {
           "date": "2026-12-29",
-          "value": 32.450446
+          "value": 32.190684
+        },
+        {
+          "date": "2026-12-30",
+          "value": 32.783511
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": -0.149,
-      "gbpPrice": 32.449733
+      "gbpChangePct": 1.842,
+      "gbpPrice": 32.783408
     },
     "brent": {
       "symbol": "BZ=F",
-      "price": 86.9,
-      "changePct": 9.681,
+      "price": 86.38,
+      "changePct": 8.901,
       "currency": "USD",
-      "observedAt": "2026-12-29T23:19:43+00:00",
+      "observedAt": "2026-12-30T05:57:54+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -25873,7 +25889,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 86.900002
+          "value": 89.370003
+        },
+        {
+          "date": "2026-12-30",
+          "value": 86.379997
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -31027,13 +31047,17 @@
         },
         {
           "date": "2026-12-29",
-          "value": 68.254723
+          "value": 69.940963
+        },
+        {
+          "date": "2026-12-30",
+          "value": 67.861001
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per barrel",
-      "gbpChangePct": -3.195,
-      "gbpPrice": 68.25322
+      "gbpChangePct": -2.974,
+      "gbpPrice": 67.86079
     }
   },
   "indices": {
@@ -41319,7 +41343,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 24936.332031
+          "value": 24936.330078
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -46492,7 +46516,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 10945.469727
+          "value": 10945.5
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -46504,10 +46528,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 48065.5,
-      "changePct": 3.49,
+      "price": 48718.62,
+      "changePct": 3.265,
       "currency": "USD",
-      "observedAt": "2026-12-29T23:30:23+00:00",
+      "observedAt": "2026-12-30T06:10:52+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -53984,6 +54008,10 @@
         {
           "date": "2026-12-29",
           "value": 48065.5
+        },
+        {
+          "date": "2026-12-30",
+          "value": 48718.621094
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61465,22 +61493,26 @@
         },
         {
           "date": "2026-12-29",
-          "value": 37752.558178
+          "value": 37616.059578
+        },
+        {
+          "date": "2026-12-30",
+          "value": 38273.842556
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.419,
-      "gbpPrice": 37751.72793
+      "gbpChangePct": 1.749,
+      "gbpPrice": 38273.721424
     }
   },
   "fx": {
     "GBPUSD": {
       "symbol": "GBPUSD=X",
-      "price": 1.2732,
-      "changePct": -5.218,
+      "price": 1.2729,
+      "changePct": -5.704,
       "currency": "USD",
-      "observedAt": "2026-12-29T23:29:42+00:00",
+      "observedAt": "2026-12-30T06:10:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -66836,7 +66868,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 1.273172
+          "value": 1.277792
+        },
+        {
+          "date": "2026-12-30",
+          "value": 1.272896
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -66846,10 +66882,10 @@
     },
     "GBPEUR": {
       "symbol": "GBPEUR=X",
-      "price": 1.1974,
-      "changePct": 0.868,
+      "price": 1.1975,
+      "changePct": 0.8,
       "currency": "EUR",
-      "observedAt": "2026-12-29T23:29:42+00:00",
+      "observedAt": "2026-12-30T06:09:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -72185,7 +72221,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 1.1974
+          "value": 1.19716
+        },
+        {
+          "date": "2026-12-30",
+          "value": 1.1975
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -72195,10 +72235,10 @@
     },
     "EURUSD": {
       "symbol": "EURUSD=X",
-      "price": 1.063,
-      "changePct": -6.054,
+      "price": 1.0628,
+      "changePct": -6.444,
       "currency": "USD",
-      "observedAt": "2026-12-29T23:29:42+00:00",
+      "observedAt": "2026-12-30T06:10:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -77530,7 +77570,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 1.063038
+          "value": 1.067578
+        },
+        {
+          "date": "2026-12-30",
+          "value": 1.062812
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -87815,13 +87859,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 269.720033
+          "value": 268.74483
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.321,
-      "gbpPrice": 269.714106
+      "gbpChangePct": -0.042,
+      "gbpPrice": 269.777673
     },
     {
       "symbol": "MSFT",
@@ -98098,13 +98142,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 362.747528
+          "value": 361.435974
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.016,
-      "gbpPrice": 362.739554
+      "gbpChangePct": -0.345,
+      "gbpPrice": 362.825045
     },
     {
       "symbol": "NVDA",
@@ -108381,13 +108425,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 110.047975
+          "value": 109.650085
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -0.806,
-      "gbpPrice": 110.045555
+      "gbpChangePct": -1.165,
+      "gbpPrice": 110.07149
     },
     {
       "symbol": "AMZN",
@@ -118664,13 +118708,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 215.202651
+          "value": 214.424562
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.407,
-      "gbpPrice": 215.197926
+      "gbpChangePct": 0.044,
+      "gbpPrice": 215.248645
     },
     {
       "symbol": "GOOGL",
@@ -128947,13 +128991,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 224.282334
+          "value": 223.471416
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.17,
-      "gbpPrice": 224.277411
+      "gbpChangePct": -1.527,
+      "gbpPrice": 224.330269
     },
     {
       "symbol": "META",
@@ -139230,13 +139274,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 567.142544
+          "value": 565.091977
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -0.544,
-      "gbpPrice": 567.130066
+      "gbpChangePct": -0.903,
+      "gbpPrice": 567.263728
     },
     {
       "symbol": "BRK-B",
@@ -149513,13 +149557,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 464.100691
+          "value": 462.422683
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.714,
-      "gbpPrice": 464.090481
+      "gbpChangePct": 0.35,
+      "gbpPrice": 464.199859
     },
     {
       "symbol": "JPM",
@@ -159796,13 +159840,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 244.421022
+          "value": 243.537291
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.352,
-      "gbpPrice": 244.415646
+      "gbpChangePct": -0.011,
+      "gbpPrice": 244.47325
     },
     {
       "symbol": "AVGO",
@@ -170079,13 +170123,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 312.589352
+          "value": 311.459151
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -1.1,
-      "gbpPrice": 312.582469
+      "gbpChangePct": -1.458,
+      "gbpPrice": 312.65614
     },
     {
       "symbol": "TSLA",
@@ -180362,13 +180406,13 @@
         },
         {
           "date": "2026-12-29",
-          "value": 301.797393
+          "value": 300.70621
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.012,
-      "gbpPrice": 301.790763
+      "gbpChangePct": -0.35,
+      "gbpPrice": 301.86189
     }
   ],
   "heatingOil": {
@@ -187979,7 +188023,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-29T23:30:29+00:00",
+    "updatedAt": "2026-12-30T06:11:00+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -208238,7 +208282,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-29T23:30:31+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-30T06:11:02+00:00",
     "supermarketIndex": {
       "vintage": "2026-W52",
       "publishedAt": "2026-12-28T09:27:44Z",
@@ -208260,10 +208304,64 @@
   },
   "news": [
     {
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T05:08:30+00:00"
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T05:07:00+00:00"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T03:43:45+00:00"
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T03:31:51+00:00"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-29T22:06:58+00:00"
+      "publishedAt": "2026-12-30T02:28:36+00:00"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T02:07:07+00:00"
+    },
+    {
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T01:40:10+00:00"
+    },
+    {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T01:33:11+00:00"
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T01:03:49+00:00"
+    },
+    {
+      "title": "Government confirms £7.5m for new national forest in North East",
+      "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-30T00:01:02Z"
     },
     {
       "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -208272,22 +208370,10 @@
       "publishedAt": "2026-12-29T21:34:32+00:00"
     },
     {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T20:40:58+00:00"
-    },
-    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-29T19:26:38+00:00"
-    },
-    {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T17:54:00+00:00"
     },
     {
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
@@ -208396,51 +208482,15 @@
       "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-29T01:01:47+00:00"
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T00:02:30+00:00"
-    },
-    {
-      "title": "How we got here: 7 moments that explain US-Cuba relations",
-      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T19:52:02+00:00"
-    },
-    {
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T19:00:14+00:00"
-    },
-    {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-28T09:25:52+00:00"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "title": "Japan executes man who stabbed 19 people to death in a care home",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T07:15:27+00:00"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-28T03:37:58+00:00"
     }
   ],
   "supplyNews": [
+    {
+      "title": "Government confirms £7.5m for new national forest in North East",
+      "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-30T00:01:02Z"
+    },
     {
       "title": "Bird flu (avian influenza): latest situation in England",
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
@@ -208554,12 +208604,6 @@
       "url": "https://www.gov.uk/government/publications/vaccination-of-poultry-against-highly-pathogenic-avian-influenza-hpai-taskforce-update-2026",
       "source": "DEFRA",
       "publishedAt": "2026-12-23T00:01:00Z"
-    },
-    {
-      "title": "Independent report: Animal Sentience Committee: report on animal welfare considerations – legislative compliance and enforcement",
-      "url": "https://www.gov.uk/government/publications/animal-sentience-committee-report-on-animal-welfare-considerations-legislative-compliance-and-enforcement",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-22T17:03:26Z"
     }
   ],
   "foodInflationHistory": [
