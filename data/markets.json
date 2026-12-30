@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:11:02+00:00",
-  "generatedAt": "2026-12-30T06:11:02+00:00",
+  "updatedAt": "2026-12-30T14:12:17+00:00",
+  "generatedAt": "2026-12-30T14:12:17+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:10+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:11+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:11+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:11+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:11+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:11+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:12+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:12+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:57+00:00"
+      "checkedAt": "2026-12-30T14:12:12+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:58+00:00"
+      "checkedAt": "2026-12-30T14:12:12+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2026-12-30T06:10:59+00:00",
+      "checkedAt": "2026-12-30T14:12:14+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:11:00+00:00",
+      "checkedAt": "2026-12-30T14:12:15+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:11:01+00:00",
+      "checkedAt": "2026-12-30T14:12:16+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:11:01+00:00",
+      "checkedAt": "2026-12-30T14:12:16+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:11:02+00:00",
+      "checkedAt": "2026-12-30T14:12:17+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,9 +88,9 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2026-12-30T06:10:59+00:00",
+      "checkedAt": "2026-12-30T14:12:14+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
-      "latestRate": 1.2729,
+      "latestRate": 1.2717,
       "eligibleSeries": 14,
       "convertedSeries": 14,
       "convertedObservations": 18563,
@@ -100,10 +100,10 @@
   "commodities": {
     "gold": {
       "symbol": "GC=F",
-      "price": 3574.7,
-      "changePct": 97.051,
+      "price": 3552.6,
+      "changePct": 95.833,
       "currency": "USD",
-      "observedAt": "2026-12-30T06:00:56+00:00",
+      "observedAt": "2026-12-30T14:02:09+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -5255,7 +5255,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 3574.699951
+          "value": 3552.600098
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -10413,20 +10413,20 @@
         },
         {
           "date": "2026-12-30",
-          "value": 2808.320516
+          "value": 2793.515372
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 0.68,
-      "gbpPrice": 2808.311729
+      "gbpChangePct": 0.15,
+      "gbpPrice": 2793.583392
     },
     "silver": {
       "symbol": "SI=F",
-      "price": 41.73,
-      "changePct": 81.214,
+      "price": 41.48,
+      "changePct": 80.129,
       "currency": "USD",
-      "observedAt": "2026-12-30T06:00:54+00:00",
+      "observedAt": "2026-12-30T14:02:08+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -15574,7 +15574,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 41.73
+          "value": 41.48
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -20728,20 +20728,20 @@
         },
         {
           "date": "2026-12-30",
-          "value": 32.783511
+          "value": 32.616961
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
-      "gbpChangePct": 1.842,
-      "gbpPrice": 32.783408
+      "gbpChangePct": 1.324,
+      "gbpPrice": 32.617756
     },
     "brent": {
       "symbol": "BZ=F",
-      "price": 86.38,
-      "changePct": 8.901,
+      "price": 85.26,
+      "changePct": 7.489,
       "currency": "USD",
-      "observedAt": "2026-12-30T05:57:54+00:00",
+      "observedAt": "2026-12-30T14:01:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -25893,7 +25893,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 86.379997
+          "value": 85.260002
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -31051,13 +31051,13 @@
         },
         {
           "date": "2026-12-30",
-          "value": 67.861001
+          "value": 67.042481
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "per barrel",
-      "gbpChangePct": -2.974,
-      "gbpPrice": 67.86079
+      "gbpChangePct": -4.144,
+      "gbpPrice": 67.044114
     }
   },
   "indices": {
@@ -41353,10 +41353,10 @@
     },
     "ftse100": {
       "symbol": "^FTSE",
-      "price": 10945.47,
-      "changePct": 47.499,
+      "price": 10962.32,
+      "changePct": 48.079,
       "currency": "GBP",
-      "observedAt": "2026-12-29T16:35:29+00:00",
+      "observedAt": "2026-12-30T13:57:10+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -46517,6 +46517,10 @@
         {
           "date": "2026-12-29",
           "value": 10945.5
+        },
+        {
+          "date": "2026-12-30",
+          "value": 10962.320312
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -46528,10 +46532,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 48718.62,
-      "changePct": 3.265,
+      "price": 48757.32,
+      "changePct": 3.347,
       "currency": "USD",
-      "observedAt": "2026-12-30T06:10:52+00:00",
+      "observedAt": "2026-12-30T14:12:08+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -54007,11 +54011,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 48065.5
+          "value": 48033.078125
         },
         {
           "date": "2026-12-30",
-          "value": 48718.621094
+          "value": 48757.320312
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61493,26 +61497,26 @@
         },
         {
           "date": "2026-12-29",
-          "value": 37616.059578
+          "value": 37590.686219
         },
         {
           "date": "2026-12-30",
-          "value": 38273.842556
+          "value": 38339.334586
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 1.749,
-      "gbpPrice": 38273.721424
+      "gbpChangePct": 1.992,
+      "gbpPrice": 38340.268931
     }
   },
   "fx": {
     "GBPUSD": {
       "symbol": "GBPUSD=X",
-      "price": 1.2729,
-      "changePct": -5.704,
+      "price": 1.2717,
+      "changePct": -5.793,
       "currency": "USD",
-      "observedAt": "2026-12-30T06:10:45+00:00",
+      "observedAt": "2026-12-30T14:11:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -66872,7 +66876,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 1.272896
+          "value": 1.271731
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -66882,10 +66886,10 @@
     },
     "GBPEUR": {
       "symbol": "GBPEUR=X",
-      "price": 1.1975,
-      "changePct": 0.8,
+      "price": 1.1981,
+      "changePct": 0.85,
       "currency": "EUR",
-      "observedAt": "2026-12-30T06:09:45+00:00",
+      "observedAt": "2026-12-30T14:11:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -72225,7 +72229,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 1.1975
+          "value": 1.1981
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -72235,10 +72239,10 @@
     },
     "EURUSD": {
       "symbol": "EURUSD=X",
-      "price": 1.0628,
-      "changePct": -6.444,
+      "price": 1.0612,
+      "changePct": -6.585,
       "currency": "USD",
-      "observedAt": "2026-12-30T06:10:45+00:00",
+      "observedAt": "2026-12-30T14:11:45+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -77574,7 +77578,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 1.062812
+          "value": 1.061233
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -87865,7 +87869,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.042,
-      "gbpPrice": 269.777673
+      "gbpPrice": 270.03224
     },
     {
       "symbol": "MSFT",
@@ -98148,7 +98152,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.345,
-      "gbpPrice": 362.825045
+      "gbpPrice": 363.167414
     },
     {
       "symbol": "NVDA",
@@ -108431,7 +108435,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -1.165,
-      "gbpPrice": 110.07149
+      "gbpPrice": 110.175356
     },
     {
       "symbol": "AMZN",
@@ -118714,7 +118718,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": 0.044,
-      "gbpPrice": 215.248645
+      "gbpPrice": 215.451757
     },
     {
       "symbol": "GOOGL",
@@ -128997,7 +129001,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -1.527,
-      "gbpPrice": 224.330269
+      "gbpPrice": 224.541952
     },
     {
       "symbol": "META",
@@ -139280,7 +139284,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.903,
-      "gbpPrice": 567.263728
+      "gbpPrice": 567.799009
     },
     {
       "symbol": "BRK-B",
@@ -149563,7 +149567,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": 0.35,
-      "gbpPrice": 464.199859
+      "gbpPrice": 464.637886
     },
     {
       "symbol": "JPM",
@@ -159846,7 +159850,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.011,
-      "gbpPrice": 244.47325
+      "gbpPrice": 244.70394
     },
     {
       "symbol": "AVGO",
@@ -170129,7 +170133,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -1.458,
-      "gbpPrice": 312.65614
+      "gbpPrice": 312.951168
     },
     {
       "symbol": "TSLA",
@@ -180412,7 +180416,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.35,
-      "gbpPrice": 301.86189
+      "gbpPrice": 302.146733
     }
   ],
   "heatingOil": {
@@ -188023,7 +188027,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2026-12-30T06:11:00+00:00",
+    "updatedAt": "2026-12-30T14:12:15+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -208282,7 +208286,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2026-12-30T06:11:02+00:00",
+    "supermarketIndexUpdatedAt": "2026-12-30T14:12:17+00:00",
     "supermarketIndex": {
       "vintage": "2026-W52",
       "publishedAt": "2026-12-28T09:27:44Z",
@@ -208304,34 +208308,136 @@
   },
   "news": [
     {
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T05:08:30+00:00"
+      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T13:27:36+00:00"
     },
     {
-      "title": "Adoption rights campaigner Philomena Lee dies",
+      "title": "Fish health checks: before moving fish into inland waters",
+      "url": "https://www.gov.uk/guidance/fish-health-checks",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-30T13:17:26Z"
+    },
+    {
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T13:14:06+00:00"
+    },
+    {
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
       "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-30T05:07:00+00:00"
+      "publishedAt": "2026-12-30T13:03:45+00:00"
+    },
+    {
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+      "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T13:02:34+00:00"
+    },
+    {
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T12:51:21+00:00"
+    },
+    {
+      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-30T12:11:23Z"
+    },
+    {
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T12:01:59+00:00"
+    },
+    {
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T11:56:25+00:00"
+    },
+    {
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T11:50:23+00:00"
+    },
+    {
+      "title": "What reasons are US leaders giving for Cuba strikes? ",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T11:43:44+00:00"
+    },
+    {
+      "title": "Resident investigated after eight killed in German building collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T11:30:30+00:00"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "publishedAt": "2026-12-30T03:43:45+00:00"
+      "publishedAt": "2026-12-30T10:47:35+00:00"
     },
     {
-      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital ",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T10:28:38+00:00"
+    },
+    {
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T08:25:19+00:00"
+    },
+    {
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T07:34:28+00:00"
+    },
+    {
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T07:09:20+00:00"
+    },
+    {
+      "title": "Young people have 'important part' in politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T06:38:21+00:00"
+    },
+    {
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T06:10:02+00:00"
+    },
+    {
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T06:05:25+00:00"
+    },
+    {
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T05:02:01+00:00"
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-30T03:31:51+00:00"
-    },
-    {
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T02:28:36+00:00"
     },
     {
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -208346,7 +208452,7 @@
       "publishedAt": "2026-12-30T01:40:10+00:00"
     },
     {
-      "title": "Cuba backlash puts distance between US and European allies",
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
       "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-30T01:33:11+00:00"
@@ -208354,7 +208460,7 @@
     {
       "title": "The end of the world? Why some experts are worried - and others aren't",
       "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "source": "BBC Business",
       "publishedAt": "2026-12-30T01:03:49+00:00"
     },
     {
@@ -208370,12 +208476,6 @@
       "publishedAt": "2026-12-29T21:34:32+00:00"
     },
     {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T19:26:38+00:00"
-    },
-    {
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
       "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -208386,105 +208486,21 @@
       "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
       "source": "DEFRA",
       "publishedAt": "2026-12-29T17:21:16Z"
-    },
-    {
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T16:44:33+00:00"
-    },
-    {
-      "title": "Submit tuberculosis (TB) test results using Sam",
-      "url": "https://www.gov.uk/guidance/sam-enrol-or-sign-in-to-submit-tuberculosis-tb-test-results",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-29T16:19:50Z"
-    },
-    {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-29T16:18:28+00:00"
-    },
-    {
-      "title": "FOI release: Funding of the Rothbury Estate - EIR2026/25538",
-      "url": "https://www.gov.uk/government/publications/funding-of-the-rothbury-estate-eir202625538",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-29T15:19:58Z"
-    },
-    {
-      "title": "How the rivalry between the US and Cuba began",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T15:02:48+00:00"
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T14:27:41+00:00"
-    },
-    {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T13:52:30+00:00"
-    },
-    {
-      "title": "US strike on Havana in maps and images",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T13:34:52+00:00"
-    },
-    {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T11:22:35+00:00"
-    },
-    {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T11:19:52+00:00"
-    },
-    {
-      "title": "Guidance: Report receipt of waste: choose a software provider",
-      "url": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-29T10:38:22Z"
-    },
-    {
-      "title": "Man who sofa surfed for two years calls for housing action",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-29T07:10:17+00:00"
-    },
-    {
-      "title": "Cost of living increases debt concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-29T06:28:44+00:00"
-    },
-    {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe? ",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T02:49:28+00:00"
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T01:41:10+00:00"
-    },
-    {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T01:01:47+00:00"
     }
   ],
   "supplyNews": [
+    {
+      "title": "Fish health checks: before moving fish into inland waters",
+      "url": "https://www.gov.uk/guidance/fish-health-checks",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-30T13:17:26Z"
+    },
+    {
+      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
+      "source": "DEFRA",
+      "publishedAt": "2026-12-30T12:11:23Z"
+    },
     {
       "title": "Government confirms £7.5m for new national forest in North East",
       "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
@@ -208592,18 +208608,6 @@
       "url": "https://www.gov.uk/government/publications/genetically-modified-organisms-liverpool-school-of-tropical-medicine-26r5101",
       "source": "DEFRA",
       "publishedAt": "2026-12-23T09:54:25Z"
-    },
-    {
-      "title": "ENVIRONMENT SECRETARY SAVES CHRISTMAS: big progress on new bird flu vaccine to protect turkeys",
-      "url": "https://www.gov.uk/government/news/environment-secretary-saves-christmas-big-progress-on-new-bird-flu-vaccine-to-protect-turkeys",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-23T00:01:00Z"
-    },
-    {
-      "title": "Independent report: Vaccination of poultry against highly pathogenic avian influenza (HPAI): taskforce update 2026",
-      "url": "https://www.gov.uk/government/publications/vaccination-of-poultry-against-highly-pathogenic-avian-influenza-hpai-taskforce-update-2026",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-23T00:01:00Z"
     }
   ],
   "foodInflationHistory": [
