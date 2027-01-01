@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T17:43:41Z",
+  "generatedAt": "2027-01-01T22:54:02Z",
   "collectionIntervalMinutes": 5,
   "displayRefreshSeconds": 60,
   "staleAfterMinutes": 120,
@@ -21,8 +21,8 @@
       "scope": "UK mobile networks",
       "format": "json",
       "status": "OK",
-      "checkedAt": "2027-01-01T17:43:38Z",
-      "sourceUpdatedAt": "2027-01-01T17:40:22.025Z",
+      "checkedAt": "2027-01-01T22:54:00Z",
+      "sourceUpdatedAt": "2027-01-01T22:50:22.048Z",
       "providerSignals": [
         {
           "provider": "EE",
@@ -32,7 +32,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -43,7 +43,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -54,7 +54,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -65,7 +65,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -76,7 +76,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "provider_status",
-          "sourceUpdatedAt": "2027-01-01T17:40:22.025Z",
+          "sourceUpdatedAt": "2027-01-01T22:50:22.048Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -87,7 +87,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "statuspage",
-          "sourceUpdatedAt": "2027-01-01T17:30:30.527Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.424Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -98,7 +98,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:30:30.527Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.726Z",
           "evidenceClass": "provider_status_and_community_reports"
         }
       ],
@@ -113,8 +113,8 @@
       "scope": "UK fixed broadband providers",
       "format": "json",
       "status": "OK",
-      "checkedAt": "2027-01-01T17:43:39Z",
-      "sourceUpdatedAt": "2027-01-01T17:40:22.025Z",
+      "checkedAt": "2027-01-01T22:54:01Z",
+      "sourceUpdatedAt": "2027-01-01T22:50:22.048Z",
       "providerSignals": [
         {
           "provider": "Virgin Media",
@@ -124,7 +124,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -135,7 +135,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -146,7 +146,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -157,7 +157,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -168,7 +168,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -179,18 +179,18 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
           "provider": "Vodafone",
-          "reportedStatus": "STATUS_UNCLEAR",
-          "rawIndicator": "unknown",
-          "summary": "Not enough user reports to tell; our own check could not load the site",
+          "reportedStatus": "NO_ISSUE_SIGNAL",
+          "rawIndicator": "operational",
+          "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.622Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.669Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -201,7 +201,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.643Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.672Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -212,7 +212,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.826Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.716Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -223,7 +223,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:31.965Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.782Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -234,7 +234,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:32.021Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.823Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -245,7 +245,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "crowd",
-          "sourceUpdatedAt": "2027-01-01T17:40:32.059Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.825Z",
           "evidenceClass": "provider_status_and_community_reports"
         },
         {
@@ -256,7 +256,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "statuspage",
-          "sourceUpdatedAt": "2027-01-01T17:40:32.164Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.913Z",
           "evidenceClass": "provider_status_and_community_reports"
         }
       ],
@@ -271,8 +271,8 @@
       "scope": "UK-wide carrier indicators",
       "format": "html",
       "status": "OK",
-      "checkedAt": "2027-01-01T17:43:39Z",
-      "sourceUpdatedAt": "2027-01-01 09:43:40",
+      "checkedAt": "2027-01-01T22:54:01Z",
+      "sourceUpdatedAt": "2027-01-01 14:54:02",
       "providerSignals": [
         {
           "provider": "EE",
@@ -282,7 +282,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
           "evidenceClass": "independent_traffic_and_reports"
         },
         {
@@ -293,7 +293,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
           "evidenceClass": "independent_traffic_and_reports"
         },
         {
@@ -304,7 +304,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
           "evidenceClass": "independent_traffic_and_reports"
         },
         {
@@ -315,7 +315,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "via": "independent_status_indicator",
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
           "evidenceClass": "independent_traffic_and_reports"
         }
       ],
@@ -330,7 +330,7 @@
       "scope": "UK-wide fixed broadband infrastructure reports",
       "format": "html",
       "status": "OK",
-      "checkedAt": "2027-01-01T17:43:40Z",
+      "checkedAt": "2027-01-01T22:54:02Z",
       "sourceUpdatedAt": null,
       "providerSignals": [
         {
@@ -366,8 +366,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:30:30.527Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.726Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -391,8 +391,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -416,8 +416,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:22.025Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:50:22.048Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "provider_status",
           "stale": false
@@ -441,8 +441,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.965Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.782Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -466,8 +466,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -481,8 +481,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -496,8 +496,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -521,8 +521,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.826Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.716Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -546,8 +546,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:32.059Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.825Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -571,8 +571,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.643Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.672Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -596,8 +596,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -611,8 +611,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -637,7 +637,7 @@
           "activeIncidents": [],
           "reportedAreas": [],
           "sourceUpdatedAt": null,
-          "checkedAt": "2027-01-01T17:43:40Z",
+          "checkedAt": "2027-01-01T22:54:02Z",
           "evidenceClass": "community_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -661,8 +661,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -686,8 +686,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -711,8 +711,8 @@
           "summary": "All systems operational",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:32.164Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.913Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "statuspage",
           "stale": false
@@ -736,8 +736,8 @@
           "summary": "All Systems Operational",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:30:30.527Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.424Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "statuspage",
           "stale": false
@@ -761,8 +761,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -786,8 +786,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -801,8 +801,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -826,8 +826,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.492Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.595Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -839,7 +839,7 @@
       "status": "NO_ISSUE_SIGNAL",
       "issueSignals": 0,
       "staleIssueSignals": 0,
-      "noIssueSignals": 1,
+      "noIssueSignals": 2,
       "unconfirmedSignals": 0,
       "observations": [
         {
@@ -851,8 +851,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:30:30.211Z",
-          "checkedAt": "2027-01-01T17:43:38Z",
+          "sourceUpdatedAt": "2027-01-01T22:10:43.201Z",
+          "checkedAt": "2027-01-01T22:54:00Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -861,13 +861,13 @@
           "sourceId": "statuspages-broadband",
           "source": "StatusPages UK broadband data",
           "url": "https://status-pages.com/broadband",
-          "status": "STATUS_UNCLEAR",
-          "rawIndicator": "unknown",
-          "summary": "Not enough user reports to tell; our own check could not load the site",
+          "status": "NO_ISSUE_SIGNAL",
+          "rawIndicator": "operational",
+          "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:31.622Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.669Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
@@ -881,8 +881,8 @@
           "summary": "",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01 09:43:40",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01 14:54:02",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "independent_traffic_and_reports",
           "via": "independent_status_indicator",
           "stale": true
@@ -906,8 +906,8 @@
           "summary": "Not enough user reports to tell; our own check reached the site",
           "activeIncidents": [],
           "reportedAreas": [],
-          "sourceUpdatedAt": "2027-01-01T17:40:32.021Z",
-          "checkedAt": "2027-01-01T17:43:39Z",
+          "sourceUpdatedAt": "2027-01-01T21:05:30.823Z",
+          "checkedAt": "2027-01-01T22:54:01Z",
           "evidenceClass": "provider_status_and_community_reports",
           "via": "crowd",
           "stale": false
