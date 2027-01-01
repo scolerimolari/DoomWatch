@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:44:10+00:00",
-  "generatedAt": "2027-01-01T06:44:10+00:00",
+  "updatedAt": "2027-01-01T19:47:06+00:00",
+  "generatedAt": "2027-01-01T19:47:06+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:06+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:06+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:06+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:06+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:07+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:07+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:07+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:07+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:07+00:00"
+      "checkedAt": "2027-01-01T19:47:01+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:07+00:00"
+      "checkedAt": "2027-01-01T19:47:02+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2027-01-01T06:44:09+00:00",
+      "checkedAt": "2027-01-01T19:47:03+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:09+00:00",
+      "checkedAt": "2027-01-01T19:47:04+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:09+00:00",
+      "checkedAt": "2027-01-01T19:47:05+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:09+00:00",
+      "checkedAt": "2027-01-01T19:47:05+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:10+00:00",
+      "checkedAt": "2027-01-01T19:47:06+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,7 +88,7 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2027-01-01T06:44:09+00:00",
+      "checkedAt": "2027-01-01T19:47:03+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
       "latestRate": 1.2667,
       "eligibleSeries": 14,
@@ -46576,10 +46576,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 49316.14,
-      "changePct": 3.417,
+      "price": 49073.23,
+      "changePct": 2.907,
       "currency": "USD",
-      "observedAt": "2027-01-01T06:44:03+00:00",
+      "observedAt": "2027-01-01T19:46:56+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -54063,11 +54063,11 @@
         },
         {
           "date": "2026-12-31",
-          "value": 49147.890625
+          "value": 49323.1875
         },
         {
           "date": "2027-01-01",
-          "value": 49316.140625
+          "value": 49073.230469
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61557,17 +61557,17 @@
         },
         {
           "date": "2026-12-31",
-          "value": 38696.597486
+          "value": 38834.617501
         },
         {
           "date": "2027-01-01",
-          "value": 38933.108778
+          "value": 38741.340983
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": 0.611,
-      "gbpPrice": 38932.77019
+      "gbpChangePct": -0.24,
+      "gbpPrice": 38741.004184
     }
   },
   "fx": {
@@ -188271,7 +188271,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2027-01-01T06:44:09+00:00",
+    "updatedAt": "2027-01-01T19:47:04+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -208530,7 +208530,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2027-01-01T06:44:10+00:00",
+    "supermarketIndexUpdatedAt": "2027-01-01T19:47:06+00:00",
     "supermarketIndex": {
       "vintage": "2026-W52",
       "publishedAt": "2026-12-28T09:27:44Z",
@@ -208552,6 +208552,90 @@
   },
   "news": [
     {
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T19:12:43+00:00"
+    },
+    {
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T19:10:11+00:00"
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T18:18:02+00:00"
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T17:37:50+00:00"
+    },
+    {
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T17:12:38+00:00"
+    },
+    {
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T16:37:30+00:00"
+    },
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T16:22:45+00:00"
+    },
+    {
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T15:21:46+00:00"
+    },
+    {
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T14:39:55+00:00"
+    },
+    {
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T12:16:53+00:00"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T11:47:07+00:00"
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2027-01-01T10:43:50+00:00"
+    },
+    {
+      "title": "Energy bills are soaring - here are four things you can do",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2027-01-01T09:15:44+00:00"
+    },
+    {
+      "title": "It's now easier to end a subscription - here's how to do it",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2027-01-01T08:59:50+00:00"
+    },
+    {
       "title": "Why it's getting easier to end your subscriptions",
       "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -208570,34 +208654,10 @@
       "publishedAt": "2027-01-01T04:10:27+00:00"
     },
     {
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations ",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2027-01-01T02:52:11+00:00"
-    },
-    {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2027-01-01T02:43:08+00:00"
-    },
-    {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2027-01-01T01:43:18+00:00"
-    },
-    {
-      "title": "Will I get the £100 energy payment and when will I receive it?",
-      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2027-01-01T01:36:19+00:00"
-    },
-    {
-      "title": "Four things to consider as energy prices soar",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2027-01-01T01:34:37+00:00"
     },
     {
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver ",
@@ -208610,12 +208670,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2027-01-01T00:38:44+00:00"
-    },
-    {
-      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2027-01-01T00:15:13+00:00"
     },
     {
       "title": "Professor Madeleine Campbell reappointed as chair of the Animal Welfare Committee, along with five committee members",
@@ -208634,12 +208688,6 @@
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-31T22:01:34+00:00"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-31T21:46:27+00:00"
     },
     {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -208682,54 +208730,6 @@
       "url": "https://www.gov.uk/guidance/apply-for-an-accommodation-licence-on-the-river-thames",
       "source": "DEFRA",
       "publishedAt": "2026-12-31T15:04:39Z"
-    },
-    {
-      "title": "Simpler recycling: household recycling in England",
-      "url": "https://www.gov.uk/guidance/simpler-recycling-household-recycling-in-england",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-31T14:22:42Z"
-    },
-    {
-      "title": "Collecting paper and card with other dry recyclable materials: written assessments",
-      "url": "https://www.gov.uk/guidance/collecting-paper-and-card-with-other-dry-recyclable-materials-written-assessments",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-31T14:21:17Z"
-    },
-    {
-      "title": "Ensuring good waste collection services for households",
-      "url": "https://www.gov.uk/guidance/ensuring-good-waste-collection-services-for-households",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-31T14:19:15Z"
-    },
-    {
-      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
-      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-31T13:18:31Z"
-    },
-    {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-31T12:33:17+00:00"
-    },
-    {
-      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-31T12:06:55+00:00"
-    },
-    {
-      "title": "Transparency data: Environmental Impact Assessment Regulations: public register",
-      "url": "https://www.gov.uk/government/publications/environmental-impact-assessment-regulations-public-register",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-31T11:52:54Z"
-    },
-    {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-31T11:08:35+00:00"
     }
   ],
   "supplyNews": [
