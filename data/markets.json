@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:47:06+00:00",
-  "generatedAt": "2027-01-01T19:47:06+00:00",
+  "updatedAt": "2027-01-02T05:59:30+00:00",
+  "generatedAt": "2027-01-02T05:59:30+00:00",
   "sources": {
     "commodities.gold": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:26+00:00"
     },
     "commodities.silver": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:26+00:00"
     },
     "commodities.brent": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:26+00:00"
     },
     "indices.sp500": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:26+00:00"
     },
     "indices.nasdaq": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:26+00:00"
     },
     "indices.ftse100": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:26+00:00"
     },
     "crypto.bitcoin": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:27+00:00"
     },
     "fx.GBPUSD": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:27+00:00"
     },
     "fx.GBPEUR": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:01+00:00"
+      "checkedAt": "2027-01-02T05:59:27+00:00"
     },
     "fx.EURUSD": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:02+00:00"
+      "checkedAt": "2027-01-02T05:59:27+00:00"
     },
     "heatingOil": {
       "status": "failed",
-      "checkedAt": "2027-01-01T19:47:03+00:00",
+      "checkedAt": "2027-01-02T05:59:28+00:00",
       "url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "error": "HTTP Error 403: Forbidden"
     },
     "roadFuel": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:04+00:00",
+      "checkedAt": "2027-01-02T05:59:29+00:00",
       "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
       "observationsImported": 469,
@@ -60,7 +60,7 @@
     },
     "foodInflation": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:05+00:00",
+      "checkedAt": "2027-01-02T05:59:30+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -69,7 +69,7 @@
     },
     "overallInflation": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:05+00:00",
+      "checkedAt": "2027-01-02T05:59:30+00:00",
       "url": "https://www.gov.uk/government/statistics/food-statistics-pocketbook/food-statistics-in-your-pocket",
       "csvUrl": "https://assets.publishing.service.gov.uk/media/6a3cfd9ada47783d87723a5d/fsp-csv-cpih-inflation-09jul2026.csv",
       "observationsImported": 76,
@@ -78,7 +78,7 @@
     },
     "supermarketPriceIndex": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:06+00:00",
+      "checkedAt": "2027-01-02T05:59:30+00:00",
       "url": "https://data.yappman.com/shelf-price-index/",
       "datasetUrl": "https://api.apify.com/v2/datasets/AvRCWqFinCiNjx3sP/items?format=json",
       "licence": "CC BY 4.0",
@@ -88,12 +88,12 @@
     },
     "gbpConversion": {
       "status": "ok",
-      "checkedAt": "2027-01-01T19:47:03+00:00",
+      "checkedAt": "2027-01-02T05:59:28+00:00",
       "rateSource": "GBPUSD=X daily history from Yahoo Finance",
-      "latestRate": 1.2667,
+      "latestRate": 1.2677,
       "eligibleSeries": 14,
       "convertedSeries": 14,
-      "convertedObservations": 18588,
+      "convertedObservations": 18589,
       "note": "USD-denominated commodities, Bitcoin and US shares receive GBP display values. Historical conversion uses the most recent GBP/USD daily close on or before each observation date; native USD source values are preserved. Index points and FX quotes remain in their natural units."
     }
   },
@@ -10427,7 +10427,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
       "gbpChangePct": 2.038,
-      "gbpPrice": 2833.267546
+      "gbpPrice": 2831.032579
     },
     "silver": {
       "symbol": "SI=F",
@@ -20750,7 +20750,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "per troy oz",
       "gbpChangePct": 5.645,
-      "gbpPrice": 33.583327
+      "gbpPrice": 33.556835
     },
     "brent": {
       "symbol": "BZ=F",
@@ -31081,7 +31081,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "per barrel",
       "gbpChangePct": 4.05,
-      "gbpPrice": 71.25602
+      "gbpPrice": 71.199811
     }
   },
   "indices": {
@@ -46576,10 +46576,10 @@
   "crypto": {
     "bitcoin": {
       "symbol": "BTC-USD",
-      "price": 49073.23,
-      "changePct": 2.907,
+      "price": 46832.12,
+      "changePct": -1.084,
       "currency": "USD",
-      "observedAt": "2027-01-01T19:46:56+00:00",
+      "observedAt": "2027-01-02T05:59:21+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -54068,6 +54068,10 @@
         {
           "date": "2027-01-01",
           "value": 49073.230469
+        },
+        {
+          "date": "2027-01-02",
+          "value": 46832.121094
         }
       ],
       "source": "Yahoo Finance chart data",
@@ -61562,21 +61566,25 @@
         {
           "date": "2027-01-01",
           "value": 38741.340983
+        },
+        {
+          "date": "2027-01-02",
+          "value": 36972.075303
         }
       ],
       "gbpCurrency": "GBP",
       "gbpUnit": "",
-      "gbpChangePct": -0.24,
-      "gbpPrice": 38741.004184
+      "gbpChangePct": -4.567,
+      "gbpPrice": 36942.588941
     }
   },
   "fx": {
     "GBPUSD": {
       "symbol": "GBPUSD=X",
-      "price": 1.2667,
-      "changePct": -6.156,
+      "price": 1.2677,
+      "changePct": -6.082,
       "currency": "USD",
-      "observedAt": "2027-01-01T04:30:45+00:00",
+      "observedAt": "2027-01-01T22:29:43+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -66957,7 +66965,7 @@
       "price": 1.2021,
       "changePct": 0.864,
       "currency": "EUR",
-      "observedAt": "2027-01-01T04:29:45+00:00",
+      "observedAt": "2027-01-01T22:29:43+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -72315,10 +72323,10 @@
     },
     "EURUSD": {
       "symbol": "EURUSD=X",
-      "price": 1.0552,
-      "changePct": -6.826,
+      "price": 1.0544,
+      "changePct": -6.896,
       "currency": "USD",
-      "observedAt": "2027-01-01T04:29:45+00:00",
+      "observedAt": "2027-01-01T22:29:43+00:00",
       "history": [
         {
           "date": "2021-11-17",
@@ -87969,7 +87977,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.533,
-      "gbpPrice": 266.30615
+      "gbpPrice": 266.09608
     },
     {
       "symbol": "MSFT",
@@ -98268,7 +98276,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.806,
-      "gbpPrice": 361.02471
+      "gbpPrice": 360.739923
     },
     {
       "symbol": "NVDA",
@@ -108567,7 +108575,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -1.087,
-      "gbpPrice": 106.457725
+      "gbpPrice": 106.373748
     },
     {
       "symbol": "AMZN",
@@ -118866,7 +118874,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.423,
-      "gbpPrice": 213.168075
+      "gbpPrice": 212.999921
     },
     {
       "symbol": "GOOGL",
@@ -129165,7 +129173,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.036,
-      "gbpPrice": 222.033631
+      "gbpPrice": 221.858484
     },
     {
       "symbol": "META",
@@ -139464,7 +139472,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.045,
-      "gbpPrice": 555.088024
+      "gbpPrice": 554.650154
     },
     {
       "symbol": "BRK-B",
@@ -149763,7 +149771,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.489,
-      "gbpPrice": 463.416752
+      "gbpPrice": 463.051195
     },
     {
       "symbol": "JPM",
@@ -160062,7 +160070,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -0.705,
-      "gbpPrice": 241.012079
+      "gbpPrice": 240.821961
     },
     {
       "symbol": "AVGO",
@@ -170361,7 +170369,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": -1.493,
-      "gbpPrice": 305.399858
+      "gbpPrice": 305.158949
     },
     {
       "symbol": "TSLA",
@@ -180660,7 +180668,7 @@
       "gbpCurrency": "GBP",
       "gbpUnit": "",
       "gbpChangePct": 0.882,
-      "gbpPrice": 307.87874
+      "gbpPrice": 307.635876
     }
   ],
   "heatingOil": {
@@ -188271,7 +188279,7 @@
         "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices"
       }
     ],
-    "updatedAt": "2027-01-01T19:47:04+00:00",
+    "updatedAt": "2027-01-02T05:59:29+00:00",
     "source": "DESNZ weekly road fuel prices",
     "sourceUrl": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
     "csvUrl": "https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv",
@@ -208530,7 +208538,7 @@
         "missingPackSize": null
       }
     ],
-    "supermarketIndexUpdatedAt": "2027-01-01T19:47:06+00:00",
+    "supermarketIndexUpdatedAt": "2027-01-02T05:59:30+00:00",
     "supermarketIndex": {
       "vintage": "2026-W52",
       "publishedAt": "2026-12-28T09:27:44Z",
@@ -208552,16 +208560,34 @@
   },
   "news": [
     {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T23:42:46+00:00"
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T22:20:53+00:00"
+    },
+    {
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2027-01-01T21:48:47+00:00"
+    },
+    {
       "title": "Truck explosion in New York City injures eight people",
       "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2027-01-01T19:12:43+00:00"
+      "publishedAt": "2027-01-01T20:38:39+00:00"
     },
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2027-01-01T19:10:11+00:00"
+      "publishedAt": "2027-01-01T19:52:32+00:00"
     },
     {
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -208580,18 +208606,6 @@
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2027-01-01T17:12:38+00:00"
-    },
-    {
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2027-01-01T16:37:30+00:00"
-    },
-    {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2027-01-01T16:22:45+00:00"
     },
     {
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -208724,12 +208738,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "publishedAt": "2026-12-31T15:16:36+00:00"
-    },
-    {
-      "title": "Apply for an accommodation licence on the River Thames",
-      "url": "https://www.gov.uk/guidance/apply-for-an-accommodation-licence-on-the-river-thames",
-      "source": "DEFRA",
-      "publishedAt": "2026-12-31T15:04:39Z"
     }
   ],
   "supplyNews": [
